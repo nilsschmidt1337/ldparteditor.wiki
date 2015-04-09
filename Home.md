@@ -1,1 +1,4 @@
-Welcome to the ldparteditor wiki!
+# LDPartEditor User Manual (Stub)
+
+***
+## Version 0.8.0
