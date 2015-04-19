@@ -1,4 +1,4 @@
-# LDPartEditor User Manual (Stub)
+# LDPartEditor User Manual (Work In Progress)
 
 ***
 This manual does not cover all [official LDraw specifications](http://www.ldraw.org/documentation/ldraw-org-file-format-standards.html) which were ratified by the LDraw Standards Commitee. If you want to start from the beginning, you should probably read the specifications first and gather some experience from [the community forums](forums.ldraw.org) to get started.
@@ -64,10 +64,13 @@ Ctrl+S | Save
 ## Analysing Part Errors:
 
 ![Double Click on Error](https://lh6.googleusercontent.com/-4n7y4_L-jsg/VTO6BmJdeFI/AAAAAAAAAc4/_UoaM-XsLjc/w270-h164-no/Error1.PNG)
+
 A double click on an item in the error list will highlight the line in the text editor.
 
-With a right click, you can open the context menu and trigger a quick fix.
 ![Context Menu On Error](https://lh6.googleusercontent.com/-f9_0h_ySgnw/VTO6BplCMmI/AAAAAAAAAc0/7MOjbx8d5dA/w345-h213-no/Error2.PNG)
+
+With a right click, you can open the context menu and trigger a quick fix.
+
 
 > **Note:** Not all errors and warnings can be fixed automatically. Some of them require human brainpower.
 
