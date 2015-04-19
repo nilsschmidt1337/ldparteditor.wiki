@@ -2,6 +2,7 @@
 
 ***
 This manual does not cover all [official LDraw specifications](http://www.ldraw.org/documentation/ldraw-org-file-format-standards.html) which were ratified by the LDraw Standards Commitee. If you want to start from the beginning, you should probably read the specifications first and gather some experience from [the community forums](forums.ldraw.org) to get started.
+
 Becoming famliar with "part authoring", the creation of parts, is just like playing an instrument: it is a matter of talent, time and effort.
 
 If you want to drop me a note, please create an **issue** [here](https://github.com/nilsschmidt1337/ldparteditor/issues).
@@ -38,3 +39,12 @@ Additionally you can set your part authoring folder and the folder for an unoffi
 
 > **Note:** In the next version 0.8.1, the LDraw path and the unofficial path folder will be automagically filled if you had set the environment variable %LDRAWDIR% (Windows only)
 
+When all paths are specified, you can hit the OK button. The program will load the primitives first and then it will parse the first line of each official library part. This will take some time and it is slower than parsing the *parts.lst* file, but it guarantees that you will the see the actual library content.
+
+# 1. The Text Editor
+------
+![The Text Editor](https://lh4.googleusercontent.com/-OdoYjyVEbQY/VTOpWq3hAoI/AAAAAAAAAa0/LFhb3zOThxc/w593-h445-no/TextEditor.PNG)
+
+# 2. The 3D Editor
+------
+![The 3DEditor](https://lh4.googleusercontent.com/-ZI4O_bgHcHQ/VTOpY3lLUNI/AAAAAAAAAbU/8wtt5d-l7a4/w593-h445-no/3DEditor.PNG)
