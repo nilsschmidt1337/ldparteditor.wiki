@@ -41,6 +41,8 @@ Additionally, you can set your part authoring folder and the folder for the unof
 
 When all paths are specified, you can hit the OK button. The program will load the primitives first and then it will parse the first line of each official library part. This will take some time and it is slower than parsing the *parts.lst* file, but it guarantees that you will the see the actual library content.
 
+> **Pro Tip:** The application folder will contain a file named **config.gz** which stores your personal configuration. You can delete this file if you want to reset your settings. *This may be neccessary if the 3D view is broken.*
+
 # 1. The Text Editor
 ------
 ![The Text Editor](https://lh4.googleusercontent.com/-OdoYjyVEbQY/VTOpWq3hAoI/AAAAAAAAAa0/LFhb3zOThxc/w593-h445-no/TextEditor.PNG)
