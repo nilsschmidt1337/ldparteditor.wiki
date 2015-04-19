@@ -14,9 +14,9 @@ If you want to drop me a note, please create an **issue** [here](https://github.
 0. [Getting Started](https://github.com/nilsschmidt1337/ldparteditor/wiki#1-getting-started)
 1. [The Welcome Dialog](https://github.com/nilsschmidt1337/ldparteditor/wiki#2-the-welcome-dialog)
 2. [The Text Editor](https://github.com/nilsschmidt1337/ldparteditor/wiki#3-the-text-editor)
-    * [Shortkeys](https://github.com/nilsschmidt1337/ldparteditor/wiki#shortkeys)
+    * [Text Editor Shortkeys](https://github.com/nilsschmidt1337/ldparteditor/wiki#text-editor-shortkeys)
     * [Analysing Part Errors](https://github.com/nilsschmidt1337/ldparteditor/wiki#analysing-part-errors)
-    * [Buttons](https://github.com/nilsschmidt1337/ldparteditor/wiki#buttons)
+    * [Text Editor Buttons](https://github.com/nilsschmidt1337/ldparteditor/wiki#text-editor-buttons)
     * [Features for the Advanced User](https://github.com/nilsschmidt1337/ldparteditor/wiki#features-for-the-advanced-user)
 3. [The 3D Editor](https://github.com/nilsschmidt1337/ldparteditor/wiki#4-the-3d-editor)
 
@@ -68,7 +68,7 @@ The text editor let you edit the content of a *.dat file.
 
 [![Top](https://lh5.googleusercontent.com/-UNx5HtHVvYo/VTPVcBX0iQI/AAAAAAAAAgU/dvVKTTNLB-Q/w36-h26-no/top.png)](https://github.com/nilsschmidt1337/ldparteditor/wiki#table-of-contents)
 
-## Shortkeys:
+## Text Editor Shortkeys:
 
 Keys    | Action
 --------|--------|
@@ -99,7 +99,7 @@ With a right click, you can open the context menu and trigger a quick fix.
 
 [![Top](https://lh5.googleusercontent.com/-UNx5HtHVvYo/VTPVcBX0iQI/AAAAAAAAAgU/dvVKTTNLB-Q/w36-h26-no/top.png)](https://github.com/nilsschmidt1337/ldparteditor/wiki#table-of-contents)
 
-## Buttons:
+## Text Editor Buttons:
 
 Button  | Action
 --------|--------|
