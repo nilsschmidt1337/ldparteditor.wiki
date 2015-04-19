@@ -101,7 +101,7 @@ Button  | Action
 ![Round](https://lh5.googleusercontent.com/-CMto-DsU4uI/VTO-YBguVzI/AAAAAAAAAeY/yJOhW0JGf2w/w26-h23-no/txtRound.PNG) | Rounds the selection. ![Rounding Settings](https://lh4.googleusercontent.com/-pmGNtswsu2c/VTOpRzl5QQI/AAAAAAAAAZk/ficH1p2uJG8/w218-h269-no/RoundCtrl.PNG) You can customise the rounding settings by pressing **Ctrl** and clicking on this button
 ![Toggle TEXMAP](https://lh5.googleusercontent.com/-jTPtfhQa4jc/VTO-aj9XqiI/AAAAAAAAAe4/f1QVv1Fboas/w28-h23-no/txtTexmap.PNG) | Toggles texmap geometry data meta command for the selected text **!:**
 ![Toggle Comment](https://lh3.googleusercontent.com/-P15-HXvqRLM/VTO-a28d-GI/AAAAAAAAAfU/FN5C7WKfs5s/w26-h25-no/txtComment.PNG) | Toggles the comment mask for the selected text
-![Palette]() | Opens a dialog for choosing a colour for the selected text. **Pro Tip:** You can customise the colour palette by pressing **Ctrl** and clicking on a colour button
+![Palette](https://lh3.googleusercontent.com/-EpCoGF9KW2k/VTO-WtUNwKI/AAAAAAAAAeI/xsOUBEzAwGs/w27-h24-no/txtPalette.PNG) | Opens a dialog for choosing a colour for the selected text. **Pro Tip:** You can customise the colour palette by pressing **Ctrl** and clicking on a colour button
 
 ## Features for the advanced user
 
