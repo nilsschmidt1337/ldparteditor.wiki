@@ -61,6 +61,17 @@ Ctrl+Z | Undo
 Ctrl+Y | Redo
 Ctrl+S | Save
 
+## Analysing Part Errors:
+
+![Double Click on Error](https://lh6.googleusercontent.com/-4n7y4_L-jsg/VTO6BmJdeFI/AAAAAAAAAc4/_UoaM-XsLjc/w270-h164-no/Error1.PNG)
+A double click on an item in the error list will highlight the line in the text editor.
+
+With a right click, you can open the context menu and trigger a quick fix.
+![Context Menu On Error](https://lh6.googleusercontent.com/-f9_0h_ySgnw/VTO6BplCMmI/AAAAAAAAAc0/7MOjbx8d5dA/w345-h213-no/Error2.PNG)
+
+> **Note:** Not all errors and warnings can be fixed automatically. Some of them require human brainpower.
+
+
 # 2. The 3D Editor
 ------
 ![The 3DEditor](https://lh4.googleusercontent.com/-ZI4O_bgHcHQ/VTOpY3lLUNI/AAAAAAAAAbU/8wtt5d-l7a4/w593-h445-no/3DEditor.PNG)
