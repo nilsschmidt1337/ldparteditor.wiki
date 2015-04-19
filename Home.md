@@ -84,6 +84,11 @@ Button  | Action
 ![OpenDat](https://lh6.googleusercontent.com/-HaUKAUomEw8/VTO-Wfr8FSI/AAAAAAAAAd8/hjKspdbLcGw/w28-h22-no/txtOpenDat.PNG) | Opens an existing DAT file
 ![Undo](https://lh5.googleusercontent.com/-Pik5tL3Mn4o/VTO-bd3aVpI/AAAAAAAAAfc/wb66KgZ2h60/w26-h23-no/txtUndo.PNG) | Undo (max. 100 steps)
 ![Undo](https://lh3.googleusercontent.com/-xiKupNpiHNQ/VTO-XFRjdsI/AAAAAAAAAfI/q-gw0WALxUk/w24-h25-no/txtRedo.PNG) | Redo
+![Cut](https://lh5.googleusercontent.com/-Doel5iM8zE4/VTO-Ty2ucVI/AAAAAAAAAfo/rYGgkn6rG5k/w26-h23-no/txtCut.PNG) | Cut
+![Copy](https://lh5.googleusercontent.com/-49T1YeSkWEA/VTO-TbbXWhI/AAAAAAAAAfo/C4e0wtMSVTs/w26-h23-no/txtCopy.PNG) | Copy
+![Paste](https://lh3.googleusercontent.com/-PEj5EVRfvHY/VTO-W-2Hz7I/AAAAAAAAAeE/77nFuZcXrlw/w27-h24-no/txtPaste.PNG) | Paste
+![Delete](https://lh4.googleusercontent.com/-1R9pAiYUC2o/VTO-UM2qXKI/AAAAAAAAAdc/AURzEA6Scsc/w26-h24-no/txtDelete.PNG) | Delete
+![Toggle Error List](https://lh4.googleusercontent.com/-ZsdIxJVg59g/VTO-bJ1DaMI/AAAAAAAAAfA/vPgzDQD2su8/w25-h23-no/txtToggleError.PNG) | Toggles Part Error List
 
 # 2. The 3D Editor
 ------
