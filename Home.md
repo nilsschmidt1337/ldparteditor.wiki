@@ -55,6 +55,8 @@ When all paths are specified, you can hit the OK button. The program will load t
 
 > **Pro Tip:** The application folder will contain a file named **config.gz** which stores your personal configuration. You can delete this file if you want to reset your settings. *This may be neccessary if the 3D view is broken.*
 
+> **Information for beta testers:** The file **error_log** may contain useful debug information for me as the lead developer of LDPartEditor.
+
 [![Top](https://lh5.googleusercontent.com/-UNx5HtHVvYo/VTPVcBX0iQI/AAAAAAAAAgU/dvVKTTNLB-Q/w36-h26-no/top.png)](https://github.com/nilsschmidt1337/ldparteditor/wiki#table-of-contents)
 
 # 3. The Text Editor
