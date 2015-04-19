@@ -45,7 +45,8 @@ When all paths are specified, you can hit the OK button. The program will load t
 ------
 ![The Text Editor](https://lh4.googleusercontent.com/-OdoYjyVEbQY/VTOpWq3hAoI/AAAAAAAAAa0/LFhb3zOThxc/w593-h445-no/TextEditor.PNG)
 
-The text editor let you edit the content of a DAT file. 
+The text editor let you edit the content of a DAT file.
+> **Pro Tip:** You can drag and drop the tabs on other text editor windows and rearrange their order.
 
 ## Shortkeys:
 
@@ -74,6 +75,15 @@ With a right click, you can open the context menu and trigger a quick fix.
 
 > **Note:** Not all errors and warnings can be fixed automatically. Some of them require human brainpower.
 
+
+## Buttons:
+
+Button  | Action
+--------|--------|
+![New Dat](https://lh5.googleusercontent.com/-28WgagaL8RU/VTO-V-T5N6I/AAAAAAAAAfo/xqc2TehzGy4/w25-h26-no/txtNewDat.PNG) | Creates a new DAT file
+![OpenDat](https://lh6.googleusercontent.com/-HaUKAUomEw8/VTO-Wfr8FSI/AAAAAAAAAd8/hjKspdbLcGw/w28-h22-no/txtOpenDat.PNG) | Opens an existing DAT file
+![Undo](https://lh5.googleusercontent.com/-Pik5tL3Mn4o/VTO-bd3aVpI/AAAAAAAAAfc/wb66KgZ2h60/w26-h23-no/txtUndo.PNG) | Undo (max. 100 steps)
+![Undo](https://lh3.googleusercontent.com/-xiKupNpiHNQ/VTO-XFRjdsI/AAAAAAAAAfI/q-gw0WALxUk/w24-h25-no/txtRedo.PNG) | Redo
 
 # 2. The 3D Editor
 ------
