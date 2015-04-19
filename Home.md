@@ -29,7 +29,7 @@ Please note that this software is in the beta stage. Although, LPE 0.8.0 was car
 # 1. The Welcome Dialog
 ------
 
-When you start LDPartEditor for the first time (or you reset the configuration), you will see the "Welcome Dialog". In this dialog you can specify the path of your **LDraw Library**, your **LDraw Parts Tracker Username** and your **Real Name**.
+When you start LDPartEditor for the first time (or you had reset the configuration), you will see the "Welcome Dialog". In this dialog you can specify the path of your **LDraw Library**, your **LDraw Parts Tracker Username** and your **Real Name**.
 
 ![Dialog on first start](https://lh5.googleusercontent.com/-oYhJ41yoEpA/VTOpK3TWg5I/AAAAAAAAAcM/gfdQrE7Gk_M/w423-h525-no/FirstStart.PNG)
 
