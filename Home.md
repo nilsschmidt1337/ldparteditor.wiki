@@ -9,5 +9,32 @@ If you want to drop me a note, please create an **issue** [here](https://github.
 
 ## Version 0.8.0
 
-# Getting Started
+# 0. Getting Started
 ------
+
+Make sure that you choose the right architecture for your OS and JVM (64bit or 32bit).
+[Does my JVM support 64-bit?](https://github.com/nilsschmidt1337/ldparteditor/wiki/How-to-check-if-the-Java-Virtual-Machine-is-32--or-64-bit%3F)
+
+1. Download the zip-Archive from [here](http://nilsschmidt1337.github.io/ldparteditor/).
+I recommend to use the 64-bit version, if possible.
+2. Extract the archive content to the location of your choice
+      * On windows, double-click "run.bat" to start LPE.
+      * On linux/mac, you have to excecute the shell script "run.sh" to start LPE.
+
+![The application folder](https://lh3.googleusercontent.com/-yJv5KHi-XSg/VTOpKUFi98I/AAAAAAAAAcM/19H2nmuSwjk/w592-h364-no/FileListing.PNG)
+
+Please note that this software is in the beta stage. Although, LPE 0.8.0 was carefully tested and developed, there are already known issues for this release. ***There is a potential risk of data loss.***
+
+# 1. The Welcome Dialog
+------
+
+When you start LD Part Editor for the first time (or you reset the configuration), you will see the "Welcome Dialog". In this dialog you can specify the part of your **LDraw Library**, your **LDraw Parts Tracker Username** and your **Real Name**.
+
+![Dialog on first start](https://lh5.googleusercontent.com/-oYhJ41yoEpA/VTOpK3TWg5I/AAAAAAAAAcM/gfdQrE7Gk_M/w423-h525-no/FirstStart.PNG)
+
+> **Note:** If you want to contribute to the official LDraw library as a part author you have to agree to release the Work under the Creative Commons Attribution License version 2.0 ("the CCAL"). More info [here](http://www.ldraw.org/article/349.html).
+
+Additionally you can set your part authoring folder and the folder for an unofficial parts library. The benefits of using a seperate library for unofficial parts are quite self-explanatory: You can't mess up the official library content with LD Part Editor.
+
+> **Note:** In the next version 0.8.1, the LDraw path and the unofficial path folder will be automagically filled if you had set the environment variable %LDRAWDIR% (Windows only)
+
