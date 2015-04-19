@@ -14,6 +14,10 @@ If you want to drop me a note, please create an **issue** [here](https://github.
 0. [Getting Started](https://github.com/nilsschmidt1337/ldparteditor/wiki#0-getting-started)
 1. [The Welcome Dialog](https://github.com/nilsschmidt1337/ldparteditor/wiki#1-the-welcome-dialog)
 2. [The Text Editor](https://github.com/nilsschmidt1337/ldparteditor/wiki#2-the-text-editor)
+    * [Shortkeys](https://github.com/nilsschmidt1337/ldparteditor/wiki#shortkeys)
+    * [Analysing Part Errors](https://github.com/nilsschmidt1337/ldparteditor/wiki#analysing-part-errors)
+    * [Buttons](https://github.com/nilsschmidt1337/ldparteditor/wiki#buttons)
+    * [Features for the Advanced User](https://github.com/nilsschmidt1337/ldparteditor/wiki#features-for-the-advanced-user)
 3. [The 3D Editor](https://github.com/nilsschmidt1337/ldparteditor/wiki#3-the-3d-editor)
 
 # 0. Getting Started
@@ -111,7 +115,7 @@ Button  | Action
 ![Toggle Comment](https://lh3.googleusercontent.com/-P15-HXvqRLM/VTO-a28d-GI/AAAAAAAAAfU/FN5C7WKfs5s/w26-h25-no/txtComment.PNG) | Toggles the comment mask for the selected text
 ![Palette](https://lh3.googleusercontent.com/-EpCoGF9KW2k/VTO-WtUNwKI/AAAAAAAAAeI/xsOUBEzAwGs/w27-h24-no/txtPalette.PNG) | Opens a dialog for choosing a colour for the selected text. **Pro Tip:** You can customise the colour palette by pressing **Ctrl** and clicking on a colour button
 
-## Features for the advanced user
+## Features for the Advanced User
 
 
 
