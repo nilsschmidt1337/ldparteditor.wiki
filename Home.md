@@ -11,16 +11,16 @@ If you want to drop me a note, please create an **issue** [here](https://github.
 ## Version 0.8.0
 
 # Table of Contents
-0. [Getting Started](https://github.com/nilsschmidt1337/ldparteditor/wiki#0-getting-started)
-1. [The Welcome Dialog](https://github.com/nilsschmidt1337/ldparteditor/wiki#1-the-welcome-dialog)
-2. [The Text Editor](https://github.com/nilsschmidt1337/ldparteditor/wiki#2-the-text-editor)
+0. [Getting Started](https://github.com/nilsschmidt1337/ldparteditor/wiki#1-getting-started)
+1. [The Welcome Dialog](https://github.com/nilsschmidt1337/ldparteditor/wiki#2-the-welcome-dialog)
+2. [The Text Editor](https://github.com/nilsschmidt1337/ldparteditor/wiki#3-the-text-editor)
     * [Shortkeys](https://github.com/nilsschmidt1337/ldparteditor/wiki#shortkeys)
     * [Analysing Part Errors](https://github.com/nilsschmidt1337/ldparteditor/wiki#analysing-part-errors)
     * [Buttons](https://github.com/nilsschmidt1337/ldparteditor/wiki#buttons)
     * [Features for the Advanced User](https://github.com/nilsschmidt1337/ldparteditor/wiki#features-for-the-advanced-user)
-3. [The 3D Editor](https://github.com/nilsschmidt1337/ldparteditor/wiki#3-the-3d-editor)
+3. [The 3D Editor](https://github.com/nilsschmidt1337/ldparteditor/wiki#4-the-3d-editor)
 
-# 0. Getting Started
+# 1. Getting Started
 ------
 
 Make sure that you choose the right architecture for your OS and JVM (64bit or 32bit).
@@ -38,7 +38,7 @@ Please note that this software is in the beta stage. Although, LPE 0.8.0 was car
 
 [![Top](https://lh5.googleusercontent.com/-UNx5HtHVvYo/VTPVcBX0iQI/AAAAAAAAAgU/dvVKTTNLB-Q/w36-h26-no/top.png)](https://github.com/nilsschmidt1337/ldparteditor/wiki#table-of-contents)
 
-# 1. The Welcome Dialog
+# 2. The Welcome Dialog
 ------
 
 When you start LDPartEditor for the first time (or you had reset the configuration), you will see the "Welcome Dialog". In this dialog you can specify the path of your **LDraw Library**, your **LDraw Parts Tracker Username** and your **Real Name**.
@@ -57,7 +57,7 @@ When all paths are specified, you can hit the OK button. The program will load t
 
 [![Top](https://lh5.googleusercontent.com/-UNx5HtHVvYo/VTPVcBX0iQI/AAAAAAAAAgU/dvVKTTNLB-Q/w36-h26-no/top.png)](https://github.com/nilsschmidt1337/ldparteditor/wiki#table-of-contents)
 
-# 2. The Text Editor
+# 3. The Text Editor
 ------
 ![The Text Editor](https://lh4.googleusercontent.com/-OdoYjyVEbQY/VTOpWq3hAoI/AAAAAAAAAa0/LFhb3zOThxc/w593-h445-no/TextEditor.PNG)
 
@@ -130,7 +130,7 @@ Button  | Action
 
 [![Top](https://lh5.googleusercontent.com/-UNx5HtHVvYo/VTPVcBX0iQI/AAAAAAAAAgU/dvVKTTNLB-Q/w36-h26-no/top.png)](https://github.com/nilsschmidt1337/ldparteditor/wiki#table-of-contents)
 
-# 3. The 3D Editor
+# 4. The 3D Editor
 ------
 ![The 3DEditor](https://lh4.googleusercontent.com/-ZI4O_bgHcHQ/VTOpY3lLUNI/AAAAAAAAAbU/8wtt5d-l7a4/w593-h445-no/3DEditor.PNG)
 
