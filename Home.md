@@ -35,7 +35,7 @@ When you start LD Part Editor for the first time (or you reset the configuration
 
 > **Note:** If you want to contribute to the official LDraw library as a part author you have to agree to release the Work under the Creative Commons Attribution License version 2.0 ("the CCAL"). More info [here](http://www.ldraw.org/article/349.html).
 
-Additionally, you can set your part authoring folder and the folder for an unofficial parts library. The benefits of using a seperate library for unofficial parts are quite self-explanatory: You can't mess up the official library content with LD Part Editor.
+Additionally, you can set your part authoring folder and the folder for the unofficial parts library. The benefits of using a seperate library for unofficial parts are quite self-explanatory: You can't mess up the official library content with LD Part Editor.
 
 > **Note:** In the next release 0.8.1, the LDraw path and the unofficial path folder will be automagically filled if you had set the environment variable %LDRAWDIR% (Windows only)
 
@@ -44,6 +44,22 @@ When all paths are specified, you can hit the OK button. The program will load t
 # 1. The Text Editor
 ------
 ![The Text Editor](https://lh4.googleusercontent.com/-OdoYjyVEbQY/VTOpWq3hAoI/AAAAAAAAAa0/LFhb3zOThxc/w593-h445-no/TextEditor.PNG)
+
+The text editor let you edit the content of a DAT file. 
+
+## Shortkeys:
+
+Keys    | Action
+--------|--------|
+Alt+Shift+R | ![Sync Edit](https://lh4.googleusercontent.com/-KqqSCs2YJh8/VTO32HPyRbI/AAAAAAAAAcg/M-PLylvt6NA/w512-h88-no/SyncEdit.PNG) Edit vertex coordinates ("SyncEdit")
+Esc | Cancel "SyncEdit"
+Alt+F | Quick fix all issues in the selection
+Ctrl+A | Select all
+Alt+I | Inline selection
+Alt+C | Round selection
+Ctrl+Z | Undo
+Ctrl+Y | Redo
+Ctrl+S | Save
 
 # 2. The 3D Editor
 ------
