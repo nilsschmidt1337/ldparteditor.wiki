@@ -17,7 +17,7 @@ If you want to drop me a note, please create an **issue** [here](https://github.
     * [Text Editor Shortkeys](https://github.com/nilsschmidt1337/ldparteditor/wiki#text-editor-shortkeys)
     * [Analysing Part Errors](https://github.com/nilsschmidt1337/ldparteditor/wiki#analysing-part-errors)
     * [Text Editor Buttons](https://github.com/nilsschmidt1337/ldparteditor/wiki#text-editor-buttons)
-    * [Features for the Advanced User](https://github.com/nilsschmidt1337/ldparteditor/wiki#features-for-the-advanced-user)
+    * [Text Editor Features for the Advanced User](https://github.com/nilsschmidt1337/ldparteditor/wiki#text-editor-features-for-the-advanced-user)
 3. [The 3D Editor](https://github.com/nilsschmidt1337/ldparteditor/wiki#4-the-3d-editor)
 
 # 1. Getting Started
@@ -128,7 +128,7 @@ Button  | Action
 
 [![Top](https://lh5.googleusercontent.com/-UNx5HtHVvYo/VTPVcBX0iQI/AAAAAAAAAgU/dvVKTTNLB-Q/w36-h26-no/top.png)](https://github.com/nilsschmidt1337/ldparteditor/wiki#table-of-contents)
 
-## Features for the Advanced User
+## Text Editor Features for the Advanced User
 
 [![Top](https://lh5.googleusercontent.com/-UNx5HtHVvYo/VTPVcBX0iQI/AAAAAAAAAgU/dvVKTTNLB-Q/w36-h26-no/top.png)](https://github.com/nilsschmidt1337/ldparteditor/wiki#table-of-contents)
 
