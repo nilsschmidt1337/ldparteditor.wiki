@@ -29,13 +29,13 @@ Please note that this software is in the beta stage. Although, LPE 0.8.0 was car
 # 1. The Welcome Dialog
 ------
 
-When you start LD Part Editor for the first time (or you reset the configuration), you will see the "Welcome Dialog". In this dialog you can specify the path of your **LDraw Library**, your **LDraw Parts Tracker Username** and your **Real Name**.
+When you start LDPartEditor for the first time (or you reset the configuration), you will see the "Welcome Dialog". In this dialog you can specify the path of your **LDraw Library**, your **LDraw Parts Tracker Username** and your **Real Name**.
 
 ![Dialog on first start](https://lh5.googleusercontent.com/-oYhJ41yoEpA/VTOpK3TWg5I/AAAAAAAAAcM/gfdQrE7Gk_M/w423-h525-no/FirstStart.PNG)
 
 > **Note:** If you want to contribute to the official LDraw library as a part author you have to agree to release the Work under the Creative Commons Attribution License version 2.0 ("the CCAL"). More info [here](http://www.ldraw.org/article/349.html).
 
-Additionally, you can set your part authoring folder and the folder for the unofficial parts library. The benefits of using a seperate library for unofficial parts are quite self-explanatory: You can't mess up the official library content with LD Part Editor.
+Additionally, you can set your part authoring folder and the folder for the unofficial parts library. The benefits of using a seperate library for unofficial parts are quite self-explanatory: You can't mess up the official library content with LDPartEditor.
 
 > **Note:** In the next release 0.8.1, the LDraw path and the unofficial path folder will be automagically filled if you had set the environment variable %LDRAWDIR% (Windows only)
 
@@ -45,7 +45,7 @@ When all paths are specified, you can hit the OK button. The program will load t
 ------
 ![The Text Editor](https://lh4.googleusercontent.com/-OdoYjyVEbQY/VTOpWq3hAoI/AAAAAAAAAa0/LFhb3zOThxc/w593-h445-no/TextEditor.PNG)
 
-The text editor let you edit the content of a DAT file.
+The text editor let you edit the content of a *.dat file.
 > **Pro Tip:** You can drag and drop the tabs on other text editor windows and rearrange their order.
 
 ## Shortkeys:
@@ -80,15 +80,32 @@ With a right click, you can open the context menu and trigger a quick fix.
 
 Button  | Action
 --------|--------|
-![New Dat](https://lh5.googleusercontent.com/-28WgagaL8RU/VTO-V-T5N6I/AAAAAAAAAfo/xqc2TehzGy4/w25-h26-no/txtNewDat.PNG) | Creates a new DAT file
-![OpenDat](https://lh6.googleusercontent.com/-HaUKAUomEw8/VTO-Wfr8FSI/AAAAAAAAAd8/hjKspdbLcGw/w28-h22-no/txtOpenDat.PNG) | Opens an existing DAT file
+![New Dat](https://lh5.googleusercontent.com/-28WgagaL8RU/VTO-V-T5N6I/AAAAAAAAAfo/xqc2TehzGy4/w25-h26-no/txtNewDat.PNG) | Creates a new *.dat file
+![OpenDat](https://lh6.googleusercontent.com/-HaUKAUomEw8/VTO-Wfr8FSI/AAAAAAAAAd8/hjKspdbLcGw/w28-h22-no/txtOpenDat.PNG) | Opens an existing *.dat file
 ![Undo](https://lh5.googleusercontent.com/-Pik5tL3Mn4o/VTO-bd3aVpI/AAAAAAAAAfc/wb66KgZ2h60/w26-h23-no/txtUndo.PNG) | Undo (max. 100 steps)
 ![Undo](https://lh3.googleusercontent.com/-xiKupNpiHNQ/VTO-XFRjdsI/AAAAAAAAAfI/q-gw0WALxUk/w24-h25-no/txtRedo.PNG) | Redo
 ![Cut](https://lh5.googleusercontent.com/-Doel5iM8zE4/VTO-Ty2ucVI/AAAAAAAAAfo/rYGgkn6rG5k/w26-h23-no/txtCut.PNG) | Cut
 ![Copy](https://lh5.googleusercontent.com/-49T1YeSkWEA/VTO-TbbXWhI/AAAAAAAAAfo/C4e0wtMSVTs/w26-h23-no/txtCopy.PNG) | Copy
 ![Paste](https://lh3.googleusercontent.com/-PEj5EVRfvHY/VTO-W-2Hz7I/AAAAAAAAAeE/77nFuZcXrlw/w27-h24-no/txtPaste.PNG) | Paste
 ![Delete](https://lh4.googleusercontent.com/-1R9pAiYUC2o/VTO-UM2qXKI/AAAAAAAAAdc/AURzEA6Scsc/w26-h24-no/txtDelete.PNG) | Delete
-![Toggle Error List](https://lh4.googleusercontent.com/-ZsdIxJVg59g/VTO-bJ1DaMI/AAAAAAAAAfA/vPgzDQD2su8/w25-h23-no/txtToggleError.PNG) | Toggles Part Error List
+![Toggle Error List](https://lh4.googleusercontent.com/-ZsdIxJVg59g/VTO-bJ1DaMI/AAAAAAAAAfA/vPgzDQD2su8/w25-h23-no/txtToggleError.PNG) | Toggles the part error list visibility.
+![Find and Replace](https://lh6.googleusercontent.com/-XfiFA_H7GgI/VTO-Uu96duI/AAAAAAAAAdg/WYWoH2cHYgw/w26-h24-no/txtFindReplace.PNG) | Opens a standard search and replace dialog. The dialog uses the text editor tab which was last selected.
+![Sort](https://lh4.googleusercontent.com/-fBbKepcmKIg/VTO-ZSJ9DrI/AAAAAAAAAeo/BVt5XslsvxM/w27-h25-no/txtSort.PNG) | Sorts the text editor content by a custom criteria. You can set the scope to **file** or **selection** and you can sort by... 1. ...**colour**, ascending. 2. ...**colour**, descending. 3. ...**type**, ascending. 4. ...**type**, descending. 5. ...**type and then colour**, ascending. 6. ...**type and then colour**, descending. **Pro Tip:** The sorting process will *not* change the BFC winding or !TEXMAP definitions.
+![Split Quads](https://lh6.googleusercontent.com/-4PtSC5BKKUU/VTO-Z-X-a5I/AAAAAAAAAfY/Ex3A1Q3Ux9Q/w26-h24-no/txtSplitQuads.PNG) | Splits selected quad lines (type 4) into triangles (type 3)
+![Unrectifier](https://lh4.googleusercontent.com/-QqKxWkFicOo/VTO-b5ppKTI/AAAAAAAAAfE/fv_3dc-J18Q/w28-h24-no/txtUnrectifier.PNG) | Splits all quad lines (type 4) into triangles (type 3) and inlines all *rect* primitives
+![Duplicates](https://lh4.googleusercontent.com/-YRfHniYeEIU/VTO-Xdl8xqI/AAAAAAAAAeQ/MHCgkw51PW4/w27-h23-no/txtRemoveDuplicates.PNG) | Removes all duplicates and all invisible optional lines
+![Inline](https://lh3.googleusercontent.com/-SUMRdwaJ0ek/VTO-U0jN-ZI/AAAAAAAAAfo/POUxfzGHcJA/w27-h24-no/txtInline.PNG) | Inlines the selection with partial BFC conformity
+![Inline Deep](https://lh3.googleusercontent.com/-Aj6S9jFMDqg/VTO-VEW7hNI/AAAAAAAAAfo/9LwZmbQn_NA/w25-h24-no/txtInlineDeep.PNG) | Inlines the selection recursively with partial BFC conformity and no comments and whitespace ("Deep Inline")
+![Inline Linked](https://lh4.googleusercontent.com/-yyTzhEZ3LI8/VTPKmQx8PHI/AAAAAAAAAf4/eyfw-y5nTaU/w28-h26-no/txtInlineLinked.PNG) | Inlines the selection "linked" so that the inlined file can be automatically exported with the **Subfile Compiler** (see *Features for the advanced user*)
+![Compile Subfile Data](https://lh5.googleusercontent.com/-0-BOpkbUNm8/VTO-TYPSx4I/AAAAAAAAAfo/d8R6Z1F-q7M/w26-h23-no/txtCompileSubfiles.PNG) | Parses the file for *!LPE INLINE* meta commands and builds the subfiles automatically (see *Features for the advanced user*)
+![Round](https://lh5.googleusercontent.com/-CMto-DsU4uI/VTO-YBguVzI/AAAAAAAAAeY/yJOhW0JGf2w/w26-h23-no/txtRound.PNG) | Rounds the selection. ![Rounding Settings](https://lh4.googleusercontent.com/-pmGNtswsu2c/VTOpRzl5QQI/AAAAAAAAAZk/ficH1p2uJG8/w218-h269-no/RoundCtrl.PNG) You can customise the rounding settings by pressing **Ctrl** and clicking on this button
+![Toggle TEXMAP](https://lh5.googleusercontent.com/-jTPtfhQa4jc/VTO-aj9XqiI/AAAAAAAAAe4/f1QVv1Fboas/w28-h23-no/txtTexmap.PNG) | Toggles texmap geometry data meta command for the selected text **!:**
+![Toggle Comment](https://lh3.googleusercontent.com/-P15-HXvqRLM/VTO-a28d-GI/AAAAAAAAAfU/FN5C7WKfs5s/w26-h25-no/txtComment.PNG) | Toggles the comment mask for the selected text
+![Palette]() | Opens a dialog for choosing a colour for the selected text. **Pro Tip:** You can customise the colour palette by pressing **Ctrl** and clicking on a colour button
+
+## Features for the advanced user
+
+
 
 # 2. The 3D Editor
 ------
