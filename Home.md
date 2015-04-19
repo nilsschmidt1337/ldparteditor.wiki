@@ -36,6 +36,8 @@ I recommend to use the 64-bit version, if possible.
 
 Please note that this software is in the beta stage. Although, LPE 0.8.0 was carefully tested and developed, there are already known issues for this release. ***There is a potential risk of data loss.***
 
+[![Top](https://lh5.googleusercontent.com/-UNx5HtHVvYo/VTPVcBX0iQI/AAAAAAAAAgU/dvVKTTNLB-Q/w36-h26-no/top.png)](https://github.com/nilsschmidt1337/ldparteditor/wiki#table-of-contents)
+
 # 1. The Welcome Dialog
 ------
 
@@ -53,12 +55,16 @@ When all paths are specified, you can hit the OK button. The program will load t
 
 > **Pro Tip:** The application folder will contain a file named **config.gz** which stores your personal configuration. You can delete this file if you want to reset your settings. *This may be neccessary if the 3D view is broken.*
 
+[![Top](https://lh5.googleusercontent.com/-UNx5HtHVvYo/VTPVcBX0iQI/AAAAAAAAAgU/dvVKTTNLB-Q/w36-h26-no/top.png)](https://github.com/nilsschmidt1337/ldparteditor/wiki#table-of-contents)
+
 # 2. The Text Editor
 ------
 ![The Text Editor](https://lh4.googleusercontent.com/-OdoYjyVEbQY/VTOpWq3hAoI/AAAAAAAAAa0/LFhb3zOThxc/w593-h445-no/TextEditor.PNG)
 
 The text editor let you edit the content of a *.dat file.
 > **Pro Tip:** You can drag and drop the tabs on other text editor windows and rearrange their order.
+
+[![Top](https://lh5.googleusercontent.com/-UNx5HtHVvYo/VTPVcBX0iQI/AAAAAAAAAgU/dvVKTTNLB-Q/w36-h26-no/top.png)](https://github.com/nilsschmidt1337/ldparteditor/wiki#table-of-contents)
 
 ## Shortkeys:
 
@@ -74,6 +80,8 @@ Ctrl+Z | Undo
 Ctrl+Y | Redo
 Ctrl+S | Save
 
+[![Top](https://lh5.googleusercontent.com/-UNx5HtHVvYo/VTPVcBX0iQI/AAAAAAAAAgU/dvVKTTNLB-Q/w36-h26-no/top.png)](https://github.com/nilsschmidt1337/ldparteditor/wiki#table-of-contents)
+
 ## Analysing Part Errors:
 
 ![Double Click on Error](https://lh6.googleusercontent.com/-4n7y4_L-jsg/VTO6BmJdeFI/AAAAAAAAAc4/_UoaM-XsLjc/w270-h164-no/Error1.PNG)
@@ -87,6 +95,7 @@ With a right click, you can open the context menu and trigger a quick fix.
 
 > **Note:** Not all errors and warnings can be fixed automatically. Some of them require human brainpower.
 
+[![Top](https://lh5.googleusercontent.com/-UNx5HtHVvYo/VTPVcBX0iQI/AAAAAAAAAgU/dvVKTTNLB-Q/w36-h26-no/top.png)](https://github.com/nilsschmidt1337/ldparteditor/wiki#table-of-contents)
 
 ## Buttons:
 
@@ -115,10 +124,14 @@ Button  | Action
 ![Toggle Comment](https://lh3.googleusercontent.com/-P15-HXvqRLM/VTO-a28d-GI/AAAAAAAAAfU/FN5C7WKfs5s/w26-h25-no/txtComment.PNG) | Toggles the comment mask for the selected text
 ![Palette](https://lh3.googleusercontent.com/-EpCoGF9KW2k/VTO-WtUNwKI/AAAAAAAAAeI/xsOUBEzAwGs/w27-h24-no/txtPalette.PNG) | Opens a dialog for choosing a colour for the selected text. **Pro Tip:** You can customise the colour palette by pressing **Ctrl** and clicking on a colour button
 
+[![Top](https://lh5.googleusercontent.com/-UNx5HtHVvYo/VTPVcBX0iQI/AAAAAAAAAgU/dvVKTTNLB-Q/w36-h26-no/top.png)](https://github.com/nilsschmidt1337/ldparteditor/wiki#table-of-contents)
+
 ## Features for the Advanced User
 
-
+[![Top](https://lh5.googleusercontent.com/-UNx5HtHVvYo/VTPVcBX0iQI/AAAAAAAAAgU/dvVKTTNLB-Q/w36-h26-no/top.png)](https://github.com/nilsschmidt1337/ldparteditor/wiki#table-of-contents)
 
 # 3. The 3D Editor
 ------
 ![The 3DEditor](https://lh4.googleusercontent.com/-ZI4O_bgHcHQ/VTOpY3lLUNI/AAAAAAAAAbU/8wtt5d-l7a4/w593-h445-no/3DEditor.PNG)
+
+[![Top](https://lh5.googleusercontent.com/-UNx5HtHVvYo/VTPVcBX0iQI/AAAAAAAAAgU/dvVKTTNLB-Q/w36-h26-no/top.png)](https://github.com/nilsschmidt1337/ldparteditor/wiki#table-of-contents)
