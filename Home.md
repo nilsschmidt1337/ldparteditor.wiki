@@ -10,6 +10,12 @@ If you want to drop me a note, please create an **issue** [here](https://github.
 
 ## Version 0.8.0
 
+# Table of Contents
+0. [Getting Started](https://github.com/nilsschmidt1337/ldparteditor/wiki#0-getting-started)
+1. [The Welcome Dialog](https://github.com/nilsschmidt1337/ldparteditor/wiki#1-the-welcome-dialog)
+2. [The Text Editor](https://github.com/nilsschmidt1337/ldparteditor/wiki#2-the-text-editor)
+3. [The 3D Editor](https://github.com/nilsschmidt1337/ldparteditor/wiki#3-the-3d-editor)
+
 # 0. Getting Started
 ------
 
@@ -43,7 +49,7 @@ When all paths are specified, you can hit the OK button. The program will load t
 
 > **Pro Tip:** The application folder will contain a file named **config.gz** which stores your personal configuration. You can delete this file if you want to reset your settings. *This may be neccessary if the 3D view is broken.*
 
-# 1. The Text Editor
+# 2. The Text Editor
 ------
 ![The Text Editor](https://lh4.googleusercontent.com/-OdoYjyVEbQY/VTOpWq3hAoI/AAAAAAAAAa0/LFhb3zOThxc/w593-h445-no/TextEditor.PNG)
 
@@ -109,6 +115,6 @@ Button  | Action
 
 
 
-# 2. The 3D Editor
+# 3. The 3D Editor
 ------
 ![The 3DEditor](https://lh4.googleusercontent.com/-ZI4O_bgHcHQ/VTOpY3lLUNI/AAAAAAAAAbU/8wtt5d-l7a4/w593-h445-no/3DEditor.PNG)
