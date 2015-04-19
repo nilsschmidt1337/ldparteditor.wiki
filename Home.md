@@ -51,7 +51,7 @@ Additionally, you can set your part authoring folder and the folder for the unof
 
 > **Note:** In the next release 0.8.1, the LDraw path and the unofficial path folder will be automagically filled if you had set the environment variable %LDRAWDIR% (Windows only)
 
-When all paths are specified, you can hit the OK button. The program will load the primitives first and then it will parse the first line of each official library part. This will take some time and it is slower than parsing the *parts.lst* file, but it guarantees that you will the see the actual library content.
+When all paths are specified, you can hit the OK button. The program will load the primitives first and then it will parse the first line of each official library part. This will take some time and it is slower than parsing the *parts.lst* file, but it guarantees that you will see the actual library content.
 
 > **Pro Tip:** The application folder will contain a file named **config.gz** which stores your personal configuration. You can delete this file if you want to reset your settings. *This may be neccessary if the 3D view is broken.*
 
