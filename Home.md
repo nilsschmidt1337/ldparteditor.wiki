@@ -143,11 +143,11 @@ Take a look at this snippet:
 
 > 0 Stud Tube Open without Outer Cylinder
 
-> 0 Name: stud4o.dat
+> 0 Name: myTestStud.dat
 
-> 0 Author: Magnus Forsberg [MagFors]
+> 0 Author: Nils Schmidt [BlackBrick89]
 
-> 0 !LDRAW_ORG Primitive UPDATE 2011-02
+> 0 !LDRAW_ORG Unofficial_Primitive
 
 > 0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
 
