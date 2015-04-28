@@ -130,6 +130,48 @@ Button  | Action
 
 ## Text Editor Features for the Advanced User
 
+#!LPE INLINE
+
+A click on ![Compile Subfile Data](https://lh5.googleusercontent.com/-0-BOpkbUNm8/VTO-TYPSx4I/AAAAAAAAAfo/d8R6Z1F-q7M/w26-h23-no/txtCompileSubfiles.PNG) **Compile linked Subfile Data** parses the file for the special !LPE INLINE meta command.
+All data between **!LPE INLINE** and **!LPE INLINE END** is parsed as subfile data.
+
+Take a look at this snippet:
+
+> 1 9 10 -4 10 1 0 0 0 -1 0 0 0 -1 stud4o.dat
+
+> 0 **!LPE INLINE** 1 14 0 -4 0 1 0 0 0 -1 0 0 0 -1 stud4o.dat
+
+> 0 Stud Tube Open without Outer Cylinder
+
+> 0 Name: stud4o.dat
+
+> 0 Author: Magnus Forsberg [MagFors]
+
+> 0 !LDRAW_ORG Primitive UPDATE 2011-02
+
+> 0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+
+> 0 BFC CERTIFY CCW
+
+> 0 !HELP This stud is a "antistud" to be used like a underside stud,
+
+> 0 !HELP but without the outer cylinder.
+
+> 0 !HELP 1 47 0 0 0 1 0 0 0 1 0 0 0 1 stud4.dat
+
+> 0 !HISTORY 2011-12-29 [PTadmin] Official Update 2011-02
+
+> 1 7 0 0 0 2 0 0 0 -1 0 0 0 -2 4-4ring3.dat
+
+> 0 BFC INVERTNEXT
+
+> 1 14 0 -4 0 -6 0 0 0 4 0 0 0 -6 4-4cylc.dat
+
+> 0 **!LPE INLINE_END**
+
+After compiling this code, LDPartEditor creates a primitive file in your project location (inside the "P" folder), namely **stud4o.dat**.
+Colour 14 will be replaced by colour 16. The content is also multiplied by the inverse of the original transformation matrix. **4-4ring3.dat** is now light grey.
+
 [![Top](https://lh5.googleusercontent.com/-UNx5HtHVvYo/VTPVcBX0iQI/AAAAAAAAAgU/dvVKTTNLB-Q/w36-h26-no/top.png)](https://github.com/nilsschmidt1337/ldparteditor/wiki#table-of-contents)
 
 # 4. The 3D Editor
