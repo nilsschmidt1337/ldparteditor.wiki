@@ -170,7 +170,7 @@ Take a look at this snippet:
 > 0 **!LPE INLINE_END**
 
 After compiling this code, LDPartEditor creates a primitive file in your project location (inside the "P" folder), namely **myTestStud.dat**.
-Colour 14 will be replaced by colour 16. The content is also multiplied by the inverse of the original transformation matrix. **4-4ring3.dat** is now light grey.
+Colour 14 will be replaced by colour 16. The content is also multiplied by the inverse of the original transformation matrix.
 
 [![Top](https://lh5.googleusercontent.com/-UNx5HtHVvYo/VTPVcBX0iQI/AAAAAAAAAgU/dvVKTTNLB-Q/w36-h26-no/top.png)](https://github.com/nilsschmidt1337/ldparteditor/wiki#table-of-contents)
 
