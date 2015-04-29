@@ -187,6 +187,9 @@ The general workflow will proceed as follows:
 1. Create basic shapes with the **!LPE CSG_{Geom} ...** meta command (of course *{Geom}* needs to be replaced by a valid shape)
 2. Modify the shapes with the set operations  **!LPE CSG_UNION**, **!LPE CSG_DIFFERENCE**, **!LPE CSG_INTERSECTION**
 3. Compile the result with **!LPE CSG_COMPILE ...**
+4. Modify the shapes until your work is finished
+5. Inline the **!LPE CSG_COMPILE** meta command to generate the triangles
+6. Eliminate all T-junctions manually
 
 Now we will create a model like this:
 
