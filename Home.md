@@ -42,7 +42,7 @@ Please note that this software is in the beta stage. Although, LPE 0.8.0 was car
 ------
 
 When you start LDPartEditor for the first time (or you had reset the configuration), you will see the "Welcome Dialog". In this dialog you can specify the path of your **LDraw Library**, your **LDraw Parts Tracker Username** and your **Real Name**.
-
+github markdown syntax highlighting
 ![Dialog on first start](https://lh5.googleusercontent.com/-oYhJ41yoEpA/VTOpK3TWg5I/AAAAAAAAAcM/gfdQrE7Gk_M/w423-h525-no/FirstStart.PNG)
 
 > **Note:** If you want to contribute to the official LDraw library as a part author you have to agree to release the Work under the Creative Commons Attribution License version 2.0 ("the CCAL"). More info [here](http://www.ldraw.org/article/349.html).
@@ -137,12 +137,12 @@ All data between **!LPE INLINE** and **!LPE INLINE END** is parsed as subfile da
 
 *Syntax:*
 
-```
+```lua
 0 !LPE INLINE 1 [Colour Code] [Matrix] [Subfile Name]
 0 !LPE INLINE END
 ```
 **!LPE INLINE** can be *nested*.
-```
+```lua
 0 !LPE INLINE 1 [Colour Code1] [Matrix1] [Subfile Name1]
 0 !LPE INLINE 1 [Colour Code2] [Matrix2] [Subfile Name2]
 0 !LPE INLINE END
@@ -153,7 +153,7 @@ All data between **!LPE INLINE** and **!LPE INLINE END** is parsed as subfile da
 
 Take a look at this snippet:
 
-```
+```lua
 1 9 10 -4 10 1 0 0 0 -1 0 0 0 -1 myTestStud.dat
 0 !LPE INLINE 1 14 0 -4 0 1 0 0 0 -1 0 0 0 -1 myTestStud.dat
 0 Stud Tube Open without Outer Cylinder
