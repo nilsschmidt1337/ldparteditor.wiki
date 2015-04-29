@@ -177,6 +177,17 @@ Colour 14 will be replaced by colour 16. The content is also multiplied by the i
 
 [![Top](https://lh5.googleusercontent.com/-UNx5HtHVvYo/VTPVcBX0iQI/AAAAAAAAAgU/dvVKTTNLB-Q/w36-h26-no/top.png)](https://github.com/nilsschmidt1337/ldparteditor/wiki#table-of-contents)
 
+### !LPE CSG - Contructive Solid Geometry (CSG)
+
+LDPartEditor has build-in CSG features. You can use CSG bodies by defining them with the text editor.
+I recommend to use basic LDraw primitives first (like *box.dat* and *8-8sphe.dat*), so you can transform them into a CSG model later on.
+
+The general workflow will proceed as follows:
+
+1. Create basic shapes with the **!LPE CSG_{Geom} ...** meta command (of course *{Geom}* needs to be replaced by a valid shape)
+2. Modify the shapes with the set operations  **!LPE CSG_UNION**, **!LPE CSG_DIFFERENCE**, **!LPE CSG_INTERSECTION**
+3. Compile the result with **!LPE CSG_COMPILE ...**
+
 # 4. The 3D Editor
 ------
 ![The 3DEditor](https://lh4.googleusercontent.com/-ZI4O_bgHcHQ/VTOpY3lLUNI/AAAAAAAAAbU/8wtt5d-l7a4/w593-h445-no/3DEditor.PNG)
