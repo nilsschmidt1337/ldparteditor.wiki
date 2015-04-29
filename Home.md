@@ -244,6 +244,8 @@ CSG supports the following shapes
 - [x] CSG_ELLIPSOID
 - [x] CSG_QUAD
 
+[![Top](https://lh5.googleusercontent.com/-UNx5HtHVvYo/VTPVcBX0iQI/AAAAAAAAAgU/dvVKTTNLB-Q/w36-h26-no/top.png)](https://github.com/nilsschmidt1337/ldparteditor/wiki#table-of-contents)
+
 # 4. The 3D Editor
 ------
 ![The 3DEditor](https://lh4.googleusercontent.com/-ZI4O_bgHcHQ/VTOpY3lLUNI/AAAAAAAAAbU/8wtt5d-l7a4/w593-h445-no/3DEditor.PNG)
