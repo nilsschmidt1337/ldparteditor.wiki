@@ -240,7 +240,7 @@ Now we will create a model like this:
 ...
 ```
 
-> **Note:** Change *0 !LPE CSG_COMPILE f* to *0 !LPE CSG_COMPILE d* and see what happens. Do you understand why it displays three green cylinders?
+> **Note:** Change **0 !LPE CSG_COMPILE _f_** to **0 !LPE CSG_COMPILE _d_** and see what happens. Do you understand why it displays three green cylinders?
 
 CSG supports the following shapes 
 - [x] CSG_CIRCLE
