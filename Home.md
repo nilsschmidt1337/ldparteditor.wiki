@@ -210,7 +210,7 @@ Now we will create a model like this:
 0 !LPE CSG_EPSILON .0001
 
 0 // Define the shapes
-0 // SYNTAX 0 !LPE [CSG SHAPE] [ID] [COLOUR] [MATRIX]
+0 // SYNTAX 0 !LPE [CSG SHAPE] [ID (can be any string without spaces)] [COLOUR] [MATRIX]
 0 !LPE CSG_CUBOID    a  4 0 0 0 1 0 0 0 1 0 0 0 1
 0 !LPE CSG_ELLIPSOID b  1 0 0 0 1.35 0 0 0 1.35 0 0 0 1.35
 
@@ -219,14 +219,14 @@ Now we will create a model like this:
 0 !LPE CSG_CYLINDER  e  2 0 0 -1 .7 0 0 0 0 .7 0 2 0
 
 0 // Modify the shapes
-0 // SYNTAX 0 !LPE [CSG FUNCTION] [ID] [ID2] [ID3]
+0 // SYNTAX 0 !LPE [CSG FUNCTION] [origin ID] [origin ID2] [target ID3]
 
 0 !LPE CSG_UNION c d d
 0 !LPE CSG_UNION d e d
 0 !LPE CSG_INTERSECTION a b f
 0 !LPE CSG_DIFFERENCE f d f
 
-0 // Compile for output
+0 // Compile the output
 0 // SYNTAX 0 !LPE CSG_COMPILE [ID]
 0 // The COMPILE command displays the CSG volume on the screen
 0 // Inlining the following line will generate triangles of the CSG volume
@@ -239,6 +239,8 @@ Now we will create a model like this:
 3 4 -10 1.5752766 7.3133416 -10 -2.6084895 7.9504156 -10 9.094947E-16 8.866396
 ...
 ```
+
+> **Note:** Change *0 !LPE CSG_COMPILE f* to *0 !LPE CSG_COMPILE d* and see what happens. Do you understand why it displays three green cylinders?
 
 CSG supports the following shapes 
 - [x] CSG_CIRCLE
