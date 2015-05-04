@@ -256,4 +256,12 @@ CSG supports the following shapes
 ------
 ![The 3DEditor](https://lh4.googleusercontent.com/-ZI4O_bgHcHQ/VTOpY3lLUNI/AAAAAAAAAbU/8wtt5d-l7a4/w593-h445-no/3DEditor.PNG)
 
+It is possible to change the zoom and the rotation of the primitive area. You can zoom with **Ctrl+Scroll Wheel** and you can rotate the view by pressing the **Middle Mouse Button** and moving the mouse.
+
+You can scroll with the **Scroll Wheel**, or with **Page Up**/**Page Down** or by pressing the **Right Mouse Button** and moving the mouse.
+
+![Primitive Area](https://lh3.googleusercontent.com/-XYs8rk5JN00/VTOpPhPbB5I/AAAAAAAAAcI/L7A5QpMuTF4/w286-h478-no/Primitives.png)
+
+> **Pro Tip:** You can edit the contents of **primitive\_rules.txt** to create custom categories.
+
 [![Top](https://lh5.googleusercontent.com/-UNx5HtHVvYo/VTPVcBX0iQI/AAAAAAAAAgU/dvVKTTNLB-Q/w36-h26-no/top.png)](https://github.com/nilsschmidt1337/ldparteditor/wiki#table-of-contents)
