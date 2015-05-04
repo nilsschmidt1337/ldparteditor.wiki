@@ -269,12 +269,12 @@ You can scroll with the **Scroll Wheel**, or with **Page Up**/**Page Down** or b
 
 To insert a primitive into your model, you have to drag and drop it from the primitve area into a 3D view.
 
+![DragNDropPrimitives](https://lh4.googleusercontent.com/-XoMWaUVGpPc/VUerLyuoSGI/AAAAAAAAAiM/oe9s40xK_x8/w728-h685-no/DragNDropPrimitives.PNG)
+
 You can extend a closed primitive category ![Closed Category](https://lh5.googleusercontent.com/-bs6TBGig64c/VUetTBlUL8I/AAAAAAAAAik/g_RefnwQJnM/w74-h68-no/PrimitiveCategory.PNG) by double-clicking on it. The extended category will be look like this
 
 ![Extended Category](https://lh4.googleusercontent.com/-wnZkQpREnAk/VUetTFKBamI/AAAAAAAAAig/NkqmqFtVrPo/w278-h69-no/PrimitiveCategoryExtended.PNG)
 
 Of course, you can collapse an opened category by double-clicking on it again.
-
-![DragNDropPrimitives](https://lh4.googleusercontent.com/-XoMWaUVGpPc/VUerLyuoSGI/AAAAAAAAAiM/oe9s40xK_x8/w728-h685-no/DragNDropPrimitives.PNG)
 
 [![Top](https://lh5.googleusercontent.com/-UNx5HtHVvYo/VTPVcBX0iQI/AAAAAAAAAgU/dvVKTTNLB-Q/w36-h26-no/top.png)](https://github.com/nilsschmidt1337/ldparteditor/wiki#table-of-contents)
