@@ -19,7 +19,7 @@ If you want to drop me a note, please create an **issue** [here](https://github.
     * [Text Editor Buttons](https://github.com/nilsschmidt1337/ldparteditor/wiki#text-editor-buttons)
     * [Text Editor Features for the Advanced User](https://github.com/nilsschmidt1337/ldparteditor/wiki#text-editor-features-for-the-advanced-user)
 3. [The 3D Editor](https://github.com/nilsschmidt1337/ldparteditor/wiki#4-the-3d-editor)
-    * [The Primitive Area](https://github.com/nilsschmidt1337/ldparteditor/wiki#the-primitive-area)
+    * [Primitive Area](https://github.com/nilsschmidt1337/ldparteditor/wiki#primitive-area)
 
 # 1. Getting Started
 ------
@@ -257,7 +257,7 @@ CSG supports the following shapes
 ------
 ![The 3DEditor](https://lh4.googleusercontent.com/-ZI4O_bgHcHQ/VTOpY3lLUNI/AAAAAAAAAbU/8wtt5d-l7a4/w593-h445-no/3DEditor.PNG)
 
-## The Primitive Area
+## Primitive Area
 
 It is possible to change the zoom and the rotation of the primitive area. You can zoom with **Ctrl+Scroll Wheel** and you can rotate the view by pressing the **Middle Mouse Button** and moving the mouse.
 
