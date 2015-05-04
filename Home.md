@@ -159,9 +159,10 @@ Take a look at this snippet:
 0 !LPE INLINE 1 14 0 -4 0 1 0 0 0 -1 0 0 0 -1 myTestStud.dat
 0 Stud Tube Open without Outer Cylinder
 0 Name: myTestStud.dat
-0 Author: Nils Schmidt [BlackBrick89]
+0 Author: Magnus Forsberg [MagFors]
 0 !LDRAW_ORG Unofficial_Primitive
 0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
+
 0 BFC CERTIFY CCW
 
 1 7 0 0 0 2 0 0 0 -1 0 0 0 -2 4-4ring3.dat
