@@ -20,6 +20,7 @@ If you want to drop me a note, please create an **issue** [here](https://github.
     * [Text Editor Features for the Advanced User](https://github.com/nilsschmidt1337/ldparteditor/wiki#text-editor-features-for-the-advanced-user)
 3. [The 3D Editor](https://github.com/nilsschmidt1337/ldparteditor/wiki#4-the-3d-editor)
     * [The Primitive Area](https://github.com/nilsschmidt1337/ldparteditor/wiki#the-primitive-area)
+
 # 1. Getting Started
 ------
 
