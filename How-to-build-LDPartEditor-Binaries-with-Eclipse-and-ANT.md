@@ -37,7 +37,7 @@ You'll need the following JAR's, too
 ### com.sun.tools (optional)
 - tools.jar (to compile java sourcecode at runtime)
 
-A ANT build file can look like this:
+An **ANT build file** can look like this:
 
 ``` xml
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
