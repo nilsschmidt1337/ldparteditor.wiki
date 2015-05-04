@@ -138,12 +138,12 @@ All data between **!LPE INLINE** and **!LPE INLINE END** is parsed as subfile da
 
 *Syntax:*
 
-```lua
+```AutoIt
 0 !LPE INLINE 1 [Colour Code] [Matrix] [Subfile Name]
 0 !LPE INLINE END
 ```
 **!LPE INLINE** can be *nested*.
-```lua
+```AutoIt
 0 !LPE INLINE 1 [Colour Code1] [Matrix1] [Subfile Name1]
 0 !LPE INLINE 1 [Colour Code2] [Matrix2] [Subfile Name2]
 0 !LPE INLINE END
@@ -154,7 +154,7 @@ All data between **!LPE INLINE** and **!LPE INLINE END** is parsed as subfile da
 
 Take a look at this snippet:
 
-```lua
+```AutoIt
 1 9 10 -4 10 1 0 0 0 -1 0 0 0 -1 myTestStud.dat
 0 !LPE INLINE 1 14 0 -4 0 1 0 0 0 -1 0 0 0 -1 myTestStud.dat
 0 Stud Tube Open without Outer Cylinder
@@ -163,10 +163,7 @@ Take a look at this snippet:
 0 !LDRAW_ORG Unofficial_Primitive
 0 !LICENSE Redistributable under CCAL version 2.0 : see CAreadme.txt
 0 BFC CERTIFY CCW
-0 !HELP This stud is a "antistud" to be used like a underside stud,
-0 !HELP but without the outer cylinder.
-0 !HELP 1 47 0 0 0 1 0 0 0 1 0 0 0 1 stud4.dat
-0 !HISTORY 2011-12-29 [PTadmin] Official Update 2011-02
+
 1 7 0 0 0 2 0 0 0 -1 0 0 0 -2 4-4ring3.dat
 0 BFC INVERTNEXT
 1 14 0 -4 0 -6 0 0 0 4 0 0 0 -6 4-4cylc.dat
@@ -196,7 +193,7 @@ Now we will create a model like this:
 
 ![CSG Shape](https://lh6.googleusercontent.com/qrjXXNRN4mUcWoO19FiuyCwS1zp9rA4WyEjTdbjqF2I=w458-h370-no)
 
-```lua
+```AutoIt
 0 // CSG commands can be used in subfiles, too
 0 // The identifiers are non-global and bound to the file / subfile
 
