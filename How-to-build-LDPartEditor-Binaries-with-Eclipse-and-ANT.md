@@ -4,6 +4,7 @@ LDPartEditor depends on a whole bunch of libraries. The initial setup is not eas
 
 ### SWT
 - You'll need the Standard Widget Toolkit (SWT) [Version 4.332]
+
 And the addtional JAR's (they are included in the source)
 - swt-grouplayout.jar
 - swing2swt.jar
