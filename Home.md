@@ -8,7 +8,7 @@ Becoming famliar with "part authoring", the creation of parts, is just like play
 If you want to drop me a note, please create an **issue** [here](https://github.com/nilsschmidt1337/ldparteditor/issues) or [chat with me](http://bloochat.com/ldpartedit).
 
 
-## Version 0.8.1
+## Version 0.8.1b
 
 # Table of Contents
 0. [Getting Started](https://github.com/nilsschmidt1337/ldparteditor/wiki#1-getting-started)
@@ -35,7 +35,7 @@ I recommend to use the 64-bit version, if possible.
 
 ![The application folder](https://lh3.googleusercontent.com/-yJv5KHi-XSg/VTOpKUFi98I/AAAAAAAAAcM/19H2nmuSwjk/w592-h364-no/FileListing.PNG)
 
-Please note that this software is in the beta stage. Although, LPE 0.8.1 was carefully tested and developed, there are already known issues for this release. ***There is a potential risk of data loss.***
+Please note that this software is in the beta stage. Although, LPE 0.8.1b was carefully tested and developed, there are already known issues for this release. ***There is a potential risk of data loss.***
 
 [![Top](https://lh5.googleusercontent.com/-UNx5HtHVvYo/VTPVcBX0iQI/AAAAAAAAAgU/dvVKTTNLB-Q/w36-h26-no/top.png)](https://github.com/nilsschmidt1337/ldparteditor/wiki#table-of-contents)
 
@@ -50,7 +50,7 @@ When you start LDPartEditor for the first time (or you had reset the configurati
 
 Additionally, you can set your part authoring folder and the folder for the unofficial parts library. The benefits of using a seperate library for unofficial parts are quite self-explanatory: You can't mess up the official library content with LDPartEditor.
 
-> **Note:** In the next release 0.8.1, the LDraw path and the unofficial path folder will be automagically filled if you had set the environment variable %LDRAWDIR% (Windows only)
+> **Note:** The LDraw path and the unofficial path folder will be automagically filled if you had set the environment variable %LDRAWDIR% (Windows only)
 
 When all paths are specified, you can hit the OK button. The program will load the primitives first and then it will parse the first line of each official library part. This will take some time and it is slower than parsing the *parts.lst* file, but it guarantees that you will see the actual library content.
 
