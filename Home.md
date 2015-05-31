@@ -8,7 +8,7 @@ Becoming famliar with "part authoring", the creation of parts, is just like play
 If you want to drop me a note, please create an **issue** [here](https://github.com/nilsschmidt1337/ldparteditor/issues) or [chat with me](http://bloochat.com/ldpartedit).
 
 
-## Version 0.8.1b
+## Version 0.8.1c
 
 # Table of Contents
 0. [Getting Started](https://github.com/nilsschmidt1337/ldparteditor/wiki#1-getting-started)
