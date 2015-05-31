@@ -35,7 +35,7 @@ I recommend to use the 64-bit version, if possible.
 
 ![The application folder](https://lh3.googleusercontent.com/-yJv5KHi-XSg/VTOpKUFi98I/AAAAAAAAAcM/19H2nmuSwjk/w592-h364-no/FileListing.PNG)
 
-Please note that this software is in the beta stage. Although, LPE 0.8.1b was carefully tested and developed, there are already known issues for this release. ***There is a potential risk of data loss.***
+Please note that this software is in the beta stage. Although, LPE 0.8.1c was carefully tested and developed, there are already known issues for this release. ***There is a potential risk of data loss.***
 
 [![Top](https://lh5.googleusercontent.com/-UNx5HtHVvYo/VTPVcBX0iQI/AAAAAAAAAgU/dvVKTTNLB-Q/w36-h26-no/top.png)](https://github.com/nilsschmidt1337/ldparteditor/wiki#table-of-contents)
 
