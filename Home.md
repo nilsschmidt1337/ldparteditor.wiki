@@ -8,7 +8,7 @@ Becoming famliar with "part authoring", the creation of parts, is just like play
 If you want to drop me a note, please create an **issue** [here](https://github.com/nilsschmidt1337/ldparteditor/issues) or [chat with me](http://bloochat.com/ldpartedit).
 
 
-## Version 0.8.1c
+## Version 0.8.1d
 
 # Table of Contents
 0. [Getting Started](https://github.com/nilsschmidt1337/ldparteditor/wiki#1-getting-started)
@@ -35,7 +35,7 @@ I recommend to use the 64-bit version, if possible.
 
 ![The application folder](https://lh3.googleusercontent.com/-yJv5KHi-XSg/VTOpKUFi98I/AAAAAAAAAcM/19H2nmuSwjk/w592-h364-no/FileListing.PNG)
 
-Please note that this software is in the beta stage. Although, LPE 0.8.1c was carefully tested and developed, there are already known issues for this release. ***There is a potential risk of data loss.***
+Please note that this software is in the beta stage. Although, LPE 0.8.1d was carefully tested and developed, there are already known issues for this release. ***There is a potential risk of data loss.***
 
 [![Top](https://lh5.googleusercontent.com/-UNx5HtHVvYo/VTPVcBX0iQI/AAAAAAAAAgU/dvVKTTNLB-Q/w36-h26-no/top.png)](https://github.com/nilsschmidt1337/ldparteditor/wiki#table-of-contents)
 
