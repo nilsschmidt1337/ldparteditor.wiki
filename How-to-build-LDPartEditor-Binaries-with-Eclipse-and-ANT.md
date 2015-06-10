@@ -5,6 +5,8 @@ LDPartEditor depends on a whole bunch of libraries. The initial setup is not eas
 ### SWT
 - You'll need the Standard Widget Toolkit (SWT) [Version 4.332]
 
+...and the corresponding native binaries for the target Operating System.
+
 And the addtional JAR's (they are included in the source)
 - swt-grouplayout.jar
 - swing2swt.jar
@@ -88,11 +90,6 @@ An **ANT build file** can look like this:
             <zipfileset excludes="META-INF/*.SF" src="${eclipsePlugin}/org.eclipse.jface.databinding_1.6.200.v20130515-1857.jar"/>
             <zipfileset excludes="META-INF/*.SF" src="${eclipsePlugin}/com.ibm.icu_50.1.1.v201304230130.jar"/>
         </jar>
-    	<!-- Create update file -->
-        <zip destfile="${ws}/LDPartEditor/Updater/${os}_${arc}/update.zip"
-    	       basedir="${ws}/LDPartEditor/LDPartEditor_${os}_${arc}"
-    	       excludes="SearchForUpdates.jar, update.sh, plugin/**"
-        />
     	<!-- Create complete archive -->
     	<zip destfile="${ws}/LDPartEditor/binary/${os}_${arc}/LDPartEditor_${os}_${arc}.zip"
     	       basedir="${ws}/LDPartEditor/LDPartEditor_${os}_${arc}"
