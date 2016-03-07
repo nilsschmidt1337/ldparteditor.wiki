@@ -28,7 +28,7 @@ Make sure that you choose the right architecture for your OS and JVM (64bit or 3
 [Does my JVM support 64-bit?](https://github.com/nilsschmidt1337/ldparteditor/wiki/How-to-check-if-the-Java-Virtual-Machine-is-32--or-64-bit%3F)
 
 1. Download the zip-Archive from [here](http://nilsschmidt1337.github.io/ldparteditor/).
-I recommend to use the 64-bit version, if possible.
+I recommend to use the **64-bit** version, if possible.
 2. Extract the archive content to the location of your choice
       * On windows, double-click "run.bat" to start LPE.
       * On linux/mac, you have to excecute the shell script "run.sh" to start LPE.
