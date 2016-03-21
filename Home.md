@@ -271,7 +271,7 @@ To insert a primitive into your model, you have to drag and drop it from the pri
 
 ![DragNDropPrimitives](https://lh4.googleusercontent.com/-XoMWaUVGpPc/VUerLyuoSGI/AAAAAAAAAiM/oe9s40xK_x8/w728-h685-no/DragNDropPrimitives.PNG)
 
-You can extend a closed primitive category ![Closed Category](https://lh5.googleusercontent.com/-bs6TBGig64c/VUetTBlUL8I/AAAAAAAAAik/g_RefnwQJnM/w74-h68-no/PrimitiveCategory.PNG) by double-clicking on it. The extended category will be look like this
+You can extend a closed primitive category ![Closed Category](https://lh5.googleusercontent.com/-bs6TBGig64c/VUetTBlUL8I/AAAAAAAAAik/g_RefnwQJnM/w74-h68-no/PrimitiveCategory.PNG) by double-clicking on it. The extended category will look like this
 
 ![Extended Category](https://lh4.googleusercontent.com/-wnZkQpREnAk/VUetTFKBamI/AAAAAAAAAig/NkqmqFtVrPo/w278-h69-no/PrimitiveCategoryExtended.PNG)
 
