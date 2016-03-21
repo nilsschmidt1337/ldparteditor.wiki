@@ -315,7 +315,7 @@ Uncheck the X-axis and the Z-axis and click "OK".
 
 The vertex is now moved to a point (2.667|4|0) on this line where Y is 4.
 
-*Synopsis*: LDPE can calculate the vertext position on the line between two choosen vertices.
+*Synopsis*: LDPE can calculate the vertex position on the line between two choosen vertices.
 
 1. Select two vertices
 2. Hit the "ML" botton
