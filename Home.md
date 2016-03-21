@@ -21,8 +21,7 @@ If you want to drop me a note, please create an **issue** [here](https://github.
 4. [The 3D Editor](https://github.com/nilsschmidt1337/ldparteditor/wiki#4-the-3d-editor)
     * [Primitive Area](https://github.com/nilsschmidt1337/ldparteditor/wiki#primitive-area)
 5. [3D Editor Features for the Advanced User](https://github.com/nilsschmidt1337/ldparteditor/wiki#3d-editor-features-for-the-advanced-user)
-    * [Move a vertex on a line](https://github.com/nilsschmidt1337/ldparteditor/wiki#
-move-a-vertex-on-a-line)
+    * [Move a vertex on a line](https://github.com/nilsschmidt1337/ldparteditor/wiki#move-a-vertex-on-a-line)
 
 # 1. Getting Started
 ------
