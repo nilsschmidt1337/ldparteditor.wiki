@@ -20,7 +20,7 @@ If you want to drop me a note, please create an **issue** [here](https://github.
 3. [Text Editor Features for the Advanced User](https://github.com/nilsschmidt1337/ldparteditor/wiki#text-editor-features-for-the-advanced-user)
 4. [The 3D Editor](https://github.com/nilsschmidt1337/ldparteditor/wiki#4-the-3d-editor)
     * [Primitive Area](https://github.com/nilsschmidt1337/ldparteditor/wiki#primitive-area)
-    * [Primitive Manipulation Tricks](https://github.com/nilsschmidt1337/ldparteditor/wiki#primitive-manipulation-tricks)
+    * [Subfile Manipulation Tricks](https://github.com/nilsschmidt1337/ldparteditor/wiki#subfile-manipulation-tricks)
 5. [3D Editor Features for the Advanced User](https://github.com/nilsschmidt1337/ldparteditor/wiki#3d-editor-features-for-the-advanced-user)
     * [Move a vertex on a line](https://github.com/nilsschmidt1337/ldparteditor/wiki#move-a-vertex-on-a-line)
 
@@ -280,7 +280,7 @@ Of course, you can collapse an opened category by double-clicking on it again.
 
 [![Top](https://lh5.googleusercontent.com/-UNx5HtHVvYo/VTPVcBX0iQI/AAAAAAAAAgU/dvVKTTNLB-Q/w36-h26-no/top.png)](https://github.com/nilsschmidt1337/ldparteditor/wiki#table-of-contents)
 
-## Primitive Manipulation Tricks
+## Subfile Manipulation Tricks
 
 > **Pro Tip:** You can move the manipulator to the origin of any selected sub-part with a ****double click**** on the 3D view.
 
