@@ -18,6 +18,7 @@ If you want to drop me a note, please create an **issue** [here](https://github.
     * [Analysing Part Errors](https://github.com/nilsschmidt1337/ldparteditor/wiki#analysing-part-errors)
     * [Text Editor Buttons](https://github.com/nilsschmidt1337/ldparteditor/wiki#text-editor-buttons)
 3. [Text Editor Features for the Advanced User](https://github.com/nilsschmidt1337/ldparteditor/wiki#text-editor-features-for-the-advanced-user)
+    * [!LPE INLINE](https://github.com/nilsschmidt1337/ldparteditor/wiki#lpe-inline)
 4. [The 3D Editor](https://github.com/nilsschmidt1337/ldparteditor/wiki#4-the-3d-editor)
     * [Primitive Area](https://github.com/nilsschmidt1337/ldparteditor/wiki#primitive-area)
     * [Subfile Manipulation Tricks](https://github.com/nilsschmidt1337/ldparteditor/wiki#subfile-manipulation-tricks)
