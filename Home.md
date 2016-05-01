@@ -184,7 +184,6 @@ Colour 14 will be replaced by colour 16. The content is also multiplied by the i
 ### !LPE CSG - Contructive Solid Geometry (CSG)
 
 LDPartEditor has build-in CSG features. You can use CSG bodies by defining them with the text editor.
-I recommend to use basic LDraw primitives first (like *box.dat* and *8-8sphe.dat*), so you can edit them in the 3D editor and transform them into a CSG model later on.
 
 The general workflow will proceed as follows:
 
