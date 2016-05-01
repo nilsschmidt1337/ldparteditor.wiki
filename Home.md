@@ -47,7 +47,7 @@ Please note that this software is in the beta stage. Although, LDPE 0.8.12 was c
 
 When you start LDPartEditor for the first time (or you had reset the configuration), you will see the "Welcome Dialog". In this dialog you can specify the path of your **LDraw Library**, your **LDraw Parts Tracker Username** and your **Real Name**.
 
-![Dialog on first start](https://lh5.googleusercontent.com/-oYhJ41yoEpA/VTOpK3TWg5I/AAAAAAAAAcM/gfdQrE7Gk_M/w423-h525-no/FirstStart.PNG)
+![Dialog on first start](https://github.com/nilsschmidt1337/ldparteditor/raw/master/images/FirstStart.PNG)
 
 > **Note:** If you want to contribute to the official LDraw library as a part author you have to agree to release the Work under the Creative Commons Attribution License version 2.0 ("the CCAL"). More info [here](http://www.ldraw.org/article/349.html).
 
