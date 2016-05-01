@@ -45,7 +45,7 @@ Please note that this software is in the beta stage. Although, LDPE 0.8.12 was c
 # 2. The Welcome Dialog
 ------
 
-When you start LDPartEditor for the first time (or you had reset the configuration), you will see the "Welcome Dialog". In this dialog you can specify the path of your **LDraw Library**, your **LDraw Parts Tracker Username** and your **Real Name**.
+When you start LDPartEditor for the first time (or you had to reset the configuration), you will see the "Welcome Dialog". In this dialog you can specify the path of your **LDraw Library**, your **LDraw Parts Tracker Username** and your **Real Name**. You can choose a **locale** which will affect the appearance of the numeric fields (decimal separator). The locale will also trigger a matching GUI translation in the future. There will be a German and French localisation :)
 
 ![Dialog on first start](https://github.com/nilsschmidt1337/ldparteditor/raw/master/images/FirstStart.PNG)
 
