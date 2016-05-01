@@ -76,7 +76,7 @@ The text editor let you edit the content of a *.dat file.
 
 Keys    | Action
 --------|--------|
-Alt+Shift+R | ![Sync Edit](https://lh4.googleusercontent.com/-KqqSCs2YJh8/VTO32HPyRbI/AAAAAAAAAcg/M-PLylvt6NA/w512-h88-no/SyncEdit.PNG) Edit vertex coordinates ("SyncEdit")
+Alt+Shift+R | Edit vertex coordinates ("SyncEdit") ![Sync Edit](https://lh4.googleusercontent.com/-KqqSCs2YJh8/VTO32HPyRbI/AAAAAAAAAcg/M-PLylvt6NA/w512-h88-no/SyncEdit.PNG)
 Esc | Cancel "SyncEdit"
 Alt+F | Quick fix all issues in the selection
 Ctrl+A | Select all
