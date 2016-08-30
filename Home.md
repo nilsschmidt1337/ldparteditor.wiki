@@ -211,6 +211,7 @@ Now we will create a model like this:
 0 // SYNTAX 0 !LPE CSG_QUALITY [3 to 48]
 0 !LPE CSG_QUALITY 24
 0 // SYNTAX 0 !LPE CSG_EPSILON [>=.0001]
+0 // CSG_EPSILON is optional, too!
 0 !LPE CSG_EPSILON .0001
 
 0 // Define the shapes
