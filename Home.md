@@ -25,7 +25,7 @@ To get more technical information about the project **Java developers** should t
 
 ## Questions or need help?
 
-Please visit the [LDraw forums](forums.ldraw.org) to contact me directly.
+Please visit the [LDraw forums](http://forums.ldraw.org) to contact me directly.
 
 
 ![ldraw.org](https://lh4.googleusercontent.com/-gm8UHxogrNY/VSa67u-kLkI/AAAAAAAAAXI/akJ3r2ZvsXg/w468-h60-no/ldrawbanner.gif)
