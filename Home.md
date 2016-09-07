@@ -14,7 +14,7 @@ To get more technical information about the project **Java developers** should t
 
 | [About LDPE](LDPartEditor-overview)             | [The LDraw™ File Format](LDraw-format)   | [Setup Guide / Getting Started](Get-started)   | [Basic Usage](LDPartEditor-basic) |
 |----------------------------|---------------------------------|-------------------------------|-------------------------------|
-| [[logo.png]] | [[ldraw.png]] | [[setup.png]] | [[basic.png]] |
+| [[logo.png]] | [[fileformat.png]] | [[setup.png]] | [[basic.png]] |
 | Introduces LDPE - why I built it and what it does | Explore and understand the LDraw library standard  | A step-by-step guide to install and run LDPE | Learn how to use LDPE |
 
 
