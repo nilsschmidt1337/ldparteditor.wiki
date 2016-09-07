@@ -1,6 +1,7 @@
 :hand: **Warning:** Please note that this software is in the beta stage. Although, LDPartEditor was carefully tested and developed, there are already known issues for this release. **There is a potential risk of data loss!** 
 
 **Note:** This wiki is currently under construction. Please take a look on the [wiki backup](https://github.com/nilsschmidt1337/ldparteditor/wiki/home-backup) to visit the old wiki!!!
+------------------------
 
 Welcome to the **LDPartEditor** project - the open-source CAD tool to create and edit virtual LEGO® parts quick and easy.
 Wait? Virtual LEGO®!? Yes, you read it right. With LDPartEditor you can create CAD models based on an open standard called LDraw™. Only the fact that this standard was drafted with the intention to model real LEGO® parts. (L)ego(Draw), hence the name...
@@ -13,13 +14,13 @@ To get more technical information about the project **Java developers** should t
 
 | [About LDPE](LDPartEditor-overview)             | [The LDraw™ File Format](LDraw-format)   | [Setup Guide / Getting Started](Get-started)   | [Basic Usage](LDPartEditor-basic) |
 |----------------------------|---------------------------------|-------------------------------|-------------------------------|
-| [[/images/logo.png]] | [[/images/ldraw.png]] | [[/images/setup.png]] | [[/images/basic.png]] |
+| [[logo.png]] | [[ldraw.png]] | [[setup.png]] | [[basic.png]] |
 | Introduces LDPE - why I built it and what it does | Explore and understand the LDraw library standard  | A step-by-step guide to install and run LDPE | Learn how to use LDPE |
 
 
 | [Configuration](config)                  | [Advanced Usage](LDPartEditor-advanced)             | [Sourcecode](LDPartEditor-dev) |
 |----------------------------|---------------------------------|-------------------------------|
-| [[/images/config.png]] | [[/images/advanced.png]] | [[/images/source.png]] |
+| [[config.png]] | [[advanced.png]] | [[source.png]] |
 | Customise the program settings | Learn how to master LDPE | LDPE's magic math  |
 
 
