@@ -13,13 +13,13 @@ To get more technical information about the project **Java developers** should t
 
 | [About LDPE](LDPartEditor-overview)             | [The LDraw™ File Format](LDraw-format)   | [Setup Guide / Getting Started](Get-started)   | [Basic Usage](LDPartEditor-basic) |
 |----------------------------|---------------------------------|-------------------------------|-------------------------------|
-| [[/images/logo.png]] | [[/images/ldraw.png]] | [[/images/setup.png]] | [[/images/basic.png]] |
+| [[logo.png]] | [[ldraw.png]] | [[setup.png]] | [[basic.png]] |
 | Introduces LDPE - why I built it and what it does | Explore and understand the LDraw library standard  | A step-by-step guide to install and run LDPE | Learn how to use LDPE |
 
 
 | [Configuration](config)                  | [Advanced Usage](LDPartEditor-advanced)             | [Sourcecode](LDPartEditor-dev) |
 |----------------------------|---------------------------------|-------------------------------|
-| [[/images/config.png]] | [[/images/advanced.png]] | [[/images/source.png]] |
+| [[config.png]] | [[advanced.png]] | [[source.png]] |
 | Customise the program settings | Learn how to master LDPE | LDPE's magic math  |
 
 
