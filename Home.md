@@ -1,6 +1,7 @@
 :hand: **Warning:** Please note that this software is in the beta stage. Although, LDPartEditor was carefully tested and developed, there are already known issues for this release. **There is a potential risk of data loss!** 
 
 **Note:** This wiki is currently under construction. Please take a look on the [wiki backup](https://github.com/nilsschmidt1337/ldparteditor/wiki/home-backup) to visit the old wiki!!!
+------------------------
 
 Welcome to the **LDPartEditor** project - the open-source CAD tool to create and edit virtual LEGO® parts quick and easy.
 Wait? Virtual LEGO®!? Yes, you read it right. With LDPartEditor you can create CAD models based on an open standard called LDraw™. Only the fact that this standard was drafted with the intention to model real LEGO® parts. (L)ego(Draw), hence the name...
