@@ -3,7 +3,7 @@
 LDPartEditor depends on a whole bunch of libraries. The initial setup is not easy.
 
 ### SWT
-- You'll need the Standard Widget Toolkit (SWT) [Version 4.332]
+- You'll need the Standard Widget Toolkit (SWT) [Version 4.623]
 
 ...and the corresponding native binaries for the target Operating System.
 
@@ -20,9 +20,9 @@ You'll need the following JAR's
 - org.eclipse.osgi_3.6.0.jar
 - org.eclipse.ui.workbench_3.1.0.jar
 
-### Lightweight Java Game Library (LWJGL) [Version 2.8.4]
+### Lightweight Java Game Library (LWJGL) [Version 3.0.0]
 You'll need this
-- lwjgl_util.jar
+- lwjgl_util.jar (from LWJGL 2.8.4)
 - lwjgl.jar
 
 LWJGL requires unfortunately additional native files for the target Operating System to run. As I said before: Building this software is not easy.
