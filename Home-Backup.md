@@ -290,7 +290,7 @@ Of course, you can collapse an opened category by double-clicking on it again.
 
 ## 3D Editor Features for the Advanced User
 
-###Move a vertex on a line
+### Move a vertex on a line
 
 You can move a single vertex on a defined line between two vertices.
 Create the following snippet:
