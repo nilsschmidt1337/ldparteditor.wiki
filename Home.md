@@ -10,7 +10,7 @@ Wait? Virtual LEGO®!? Yes, you read it right. With LDPartEditor you can create 
 
 This wiki is the main source of documentation for voluntary **part creators** working with the LDPartEditor (LDPE) project. They refer to themselves as "Part Authors". The whole process is called "part authoring" :book:
 
-To get more technical information about the project **Java developers** should take a look at the sourcecode documentation. 
+**Java developers** should take a look at the sourcecode to get more technical information about the project documentation.
 
 ## Quick navigation
 
