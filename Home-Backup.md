@@ -11,19 +11,19 @@ If you want to drop me a note, please create an **issue** [here](https://github.
 ## Version 0.8.15
 
 # Table of Contents
-0. [Getting Started](https://github.com/nilsschmidt1337/ldparteditor/wiki#1-getting-started)
-1. [The Welcome Dialog](https://github.com/nilsschmidt1337/ldparteditor/wiki#2-the-welcome-dialog)
-2. [The Text Editor](https://github.com/nilsschmidt1337/ldparteditor/wiki#3-the-text-editor)
-    * [Text Editor Shortkeys](https://github.com/nilsschmidt1337/ldparteditor/wiki#text-editor-shortkeys)
-    * [Analysing Part Errors](https://github.com/nilsschmidt1337/ldparteditor/wiki#analysing-part-errors)
-    * [Text Editor Buttons](https://github.com/nilsschmidt1337/ldparteditor/wiki#text-editor-buttons)
-3. [Text Editor Features for the Advanced User](https://github.com/nilsschmidt1337/ldparteditor/wiki#text-editor-features-for-the-advanced-user)
-    * [!LPE INLINE](https://github.com/nilsschmidt1337/ldparteditor/wiki#lpe-inline)
-4. [The 3D Editor](https://github.com/nilsschmidt1337/ldparteditor/wiki#4-the-3d-editor)
-    * [Primitive Area](https://github.com/nilsschmidt1337/ldparteditor/wiki#primitive-area)
-    * [Subfile Manipulation Tricks](https://github.com/nilsschmidt1337/ldparteditor/wiki#subfile-manipulation-tricks)
-5. [3D Editor Features for the Advanced User](https://github.com/nilsschmidt1337/ldparteditor/wiki#3d-editor-features-for-the-advanced-user)
-    * [Move a vertex on a line](https://github.com/nilsschmidt1337/ldparteditor/wiki#move-a-vertex-on-a-line)
+0. [Getting Started](https://github.com/nilsschmidt1337/ldparteditor/wiki/home-backup#1-getting-started)
+1. [The Welcome Dialog](https://github.com/nilsschmidt1337/ldparteditor/wiki/home-backup#2-the-welcome-dialog)
+2. [The Text Editor](https://github.com/nilsschmidt1337/ldparteditor/wiki/home-backup#3-the-text-editor)
+    * [Text Editor Shortkeys](https://github.com/nilsschmidt1337/ldparteditor/wiki/home-backup#text-editor-shortkeys)
+    * [Analysing Part Errors](https://github.com/nilsschmidt1337/ldparteditor/wiki/home-backup#analysing-part-errors)
+    * [Text Editor Buttons](https://github.com/nilsschmidt1337/ldparteditor/wiki/home-backup#text-editor-buttons)
+3. [Text Editor Features for the Advanced User](https://github.com/nilsschmidt1337/ldparteditor/wiki/home-backup#text-editor-features-for-the-advanced-user)
+    * [!LPE INLINE](https://github.com/nilsschmidt1337/ldparteditor/wiki/home-backup#lpe-inline)
+4. [The 3D Editor](https://github.com/nilsschmidt1337/ldparteditor/wiki/home-backup#4-the-3d-editor)
+    * [Primitive Area](https://github.com/nilsschmidt1337/ldparteditor/wiki/home-backup#primitive-area)
+    * [Subfile Manipulation Tricks](https://github.com/nilsschmidt1337/ldparteditor/wiki/home-backup#subfile-manipulation-tricks)
+5. [3D Editor Features for the Advanced User](https://github.com/nilsschmidt1337/ldparteditor/wiki/home-backup#3d-editor-features-for-the-advanced-user)
+    * [Move a vertex on a line](https://github.com/nilsschmidt1337/ldparteditor/wiki/home-backup#move-a-vertex-on-a-line)
 
 # 1. Getting Started
 ------
@@ -41,7 +41,7 @@ I recommend to use the **64-bit** version, if possible.
 
 Please note that this software is in the beta stage. Although, LDPE 0.8.15 was carefully tested and developed, there are already known issues for this release. ***There is a potential risk of data loss.*** Please make a backup of all your part files you are working on. Something can go wrong in about 100.000 lines of code.
 
-[![Top](https://lh5.googleusercontent.com/-UNx5HtHVvYo/VTPVcBX0iQI/AAAAAAAAAgU/dvVKTTNLB-Q/w36-h26-no/top.png)](https://github.com/nilsschmidt1337/ldparteditor/wiki#table-of-contents)
+[![Top](https://lh5.googleusercontent.com/-UNx5HtHVvYo/VTPVcBX0iQI/AAAAAAAAAgU/dvVKTTNLB-Q/w36-h26-no/top.png)](https://github.com/nilsschmidt1337/ldparteditor/wiki/home-backup#table-of-contents)
 
 # 2. The Welcome Dialog
 ------
@@ -62,7 +62,7 @@ When all paths are specified, you can hit the OK button. The program will load t
 
 > **Information for beta testers:** The **error_log** file may contain useful debug information for me as the lead developer of LDPartEditor.
 
-[![Top](https://lh5.googleusercontent.com/-UNx5HtHVvYo/VTPVcBX0iQI/AAAAAAAAAgU/dvVKTTNLB-Q/w36-h26-no/top.png)](https://github.com/nilsschmidt1337/ldparteditor/wiki#table-of-contents)
+[![Top](https://lh5.googleusercontent.com/-UNx5HtHVvYo/VTPVcBX0iQI/AAAAAAAAAgU/dvVKTTNLB-Q/w36-h26-no/top.png)](https://github.com/nilsschmidt1337/ldparteditor/wiki/home-backup#table-of-contents)
 
 # 3. The Text Editor
 ------
@@ -71,7 +71,7 @@ When all paths are specified, you can hit the OK button. The program will load t
 The text editor let you edit the content of a *.dat file.
 > **Pro Tip:** You can drag and drop the tabs on other text editor windows and rearrange their order.
 
-[![Top](https://lh5.googleusercontent.com/-UNx5HtHVvYo/VTPVcBX0iQI/AAAAAAAAAgU/dvVKTTNLB-Q/w36-h26-no/top.png)](https://github.com/nilsschmidt1337/ldparteditor/wiki#table-of-contents)
+[![Top](https://lh5.googleusercontent.com/-UNx5HtHVvYo/VTPVcBX0iQI/AAAAAAAAAgU/dvVKTTNLB-Q/w36-h26-no/top.png)](https://github.com/nilsschmidt1337/ldparteditor/wiki/home-backup#table-of-contents)
 
 ## Text Editor Shortkeys:
 
@@ -89,7 +89,7 @@ Ctrl+Z | Undo
 Ctrl+Y | Redo
 Ctrl+S | Save
 
-[![Top](https://lh5.googleusercontent.com/-UNx5HtHVvYo/VTPVcBX0iQI/AAAAAAAAAgU/dvVKTTNLB-Q/w36-h26-no/top.png)](https://github.com/nilsschmidt1337/ldparteditor/wiki#table-of-contents)
+[![Top](https://lh5.googleusercontent.com/-UNx5HtHVvYo/VTPVcBX0iQI/AAAAAAAAAgU/dvVKTTNLB-Q/w36-h26-no/top.png)](https://github.com/nilsschmidt1337/ldparteditor/wiki/home-backup#table-of-contents)
 
 ## Analysing Part Errors:
 
@@ -104,7 +104,7 @@ With a right click, you can open the context menu and trigger a quick fix.
 
 > **Note:** Not all errors and warnings can be fixed automatically. Some of them require human brainpower.
 
-[![Top](https://lh5.googleusercontent.com/-UNx5HtHVvYo/VTPVcBX0iQI/AAAAAAAAAgU/dvVKTTNLB-Q/w36-h26-no/top.png)](https://github.com/nilsschmidt1337/ldparteditor/wiki#table-of-contents)
+[![Top](https://lh5.googleusercontent.com/-UNx5HtHVvYo/VTPVcBX0iQI/AAAAAAAAAgU/dvVKTTNLB-Q/w36-h26-no/top.png)](https://github.com/nilsschmidt1337/ldparteditor/wiki/home-backup#table-of-contents)
 
 ## Text Editor Buttons:
 
@@ -133,7 +133,7 @@ Button  | Action
 ![Toggle Comment](https://lh3.googleusercontent.com/-P15-HXvqRLM/VTO-a28d-GI/AAAAAAAAAfU/FN5C7WKfs5s/w26-h25-no/txtComment.PNG) | Toggles the comment mask for the selected text
 ![Palette](https://lh3.googleusercontent.com/-EpCoGF9KW2k/VTO-WtUNwKI/AAAAAAAAAeI/xsOUBEzAwGs/w27-h24-no/txtPalette.PNG) | Opens a dialog for choosing a colour for the selected text. **Pro Tip:** You can customise the colour palette by pressing **Ctrl** and clicking on a colour button
 
-[![Top](https://lh5.googleusercontent.com/-UNx5HtHVvYo/VTPVcBX0iQI/AAAAAAAAAgU/dvVKTTNLB-Q/w36-h26-no/top.png)](https://github.com/nilsschmidt1337/ldparteditor/wiki#table-of-contents)
+[![Top](https://lh5.googleusercontent.com/-UNx5HtHVvYo/VTPVcBX0iQI/AAAAAAAAAgU/dvVKTTNLB-Q/w36-h26-no/top.png)](https://github.com/nilsschmidt1337/ldparteditor/wiki/home-backup#table-of-contents)
 
 ## Text Editor Features for the Advanced User
 
@@ -180,7 +180,7 @@ Take a look at this snippet:
 After compiling this code, LDPartEditor creates a primitive file in your project location (inside the "P" folder), namely **myTestStud.dat**.
 Colour 14 will be replaced by colour 16. The content is also multiplied by the inverse of the original transformation matrix.
 
-[![Top](https://lh5.googleusercontent.com/-UNx5HtHVvYo/VTPVcBX0iQI/AAAAAAAAAgU/dvVKTTNLB-Q/w36-h26-no/top.png)](https://github.com/nilsschmidt1337/ldparteditor/wiki#table-of-contents)
+[![Top](https://lh5.googleusercontent.com/-UNx5HtHVvYo/VTPVcBX0iQI/AAAAAAAAAgU/dvVKTTNLB-Q/w36-h26-no/top.png)](https://github.com/nilsschmidt1337/ldparteditor/wiki/home-backup#table-of-contents)
 
 ### !LPE CSG - Contructive Solid Geometry (CSG)
 
@@ -254,7 +254,7 @@ CSG supports the following shapes
 - [x] CSG_ELLIPSOID
 - [x] CSG_QUAD
 
-[![Top](https://lh5.googleusercontent.com/-UNx5HtHVvYo/VTPVcBX0iQI/AAAAAAAAAgU/dvVKTTNLB-Q/w36-h26-no/top.png)](https://github.com/nilsschmidt1337/ldparteditor/wiki#table-of-contents)
+[![Top](https://lh5.googleusercontent.com/-UNx5HtHVvYo/VTPVcBX0iQI/AAAAAAAAAgU/dvVKTTNLB-Q/w36-h26-no/top.png)](https://github.com/nilsschmidt1337/ldparteditor/wiki/home-backup#table-of-contents)
 
 # 4. The 3D Editor
 ------
@@ -280,13 +280,13 @@ You can extend a closed primitive category ![Closed Category](https://lh5.google
 
 Of course, you can collapse an opened category by double-clicking on it again.
 
-[![Top](https://lh5.googleusercontent.com/-UNx5HtHVvYo/VTPVcBX0iQI/AAAAAAAAAgU/dvVKTTNLB-Q/w36-h26-no/top.png)](https://github.com/nilsschmidt1337/ldparteditor/wiki#table-of-contents)
+[![Top](https://lh5.googleusercontent.com/-UNx5HtHVvYo/VTPVcBX0iQI/AAAAAAAAAgU/dvVKTTNLB-Q/w36-h26-no/top.png)](https://github.com/nilsschmidt1337/ldparteditor/wiki/home-backup#table-of-contents)
 
 ## Subfile Manipulation Tricks
 
 > **Pro Tip:** You can move the manipulator to the origin of any selected sub-part with a ****double click**** on the 3D view.
 
-[![Top](https://lh5.googleusercontent.com/-UNx5HtHVvYo/VTPVcBX0iQI/AAAAAAAAAgU/dvVKTTNLB-Q/w36-h26-no/top.png)](https://github.com/nilsschmidt1337/ldparteditor/wiki#table-of-contents)
+[![Top](https://lh5.googleusercontent.com/-UNx5HtHVvYo/VTPVcBX0iQI/AAAAAAAAAgU/dvVKTTNLB-Q/w36-h26-no/top.png)](https://github.com/nilsschmidt1337/ldparteditor/wiki/home-backup#table-of-contents)
 
 ## 3D Editor Features for the Advanced User
 
@@ -332,4 +332,4 @@ The vertex is now moved to a point (2.667|4|0) on this line where Y is 4.
 4. Click on "Merge/Split"->"Set X/Y/Z (for Selection)" 
 5. Uncheck **two** axes and click OK.
 
-[![Top](https://lh5.googleusercontent.com/-UNx5HtHVvYo/VTPVcBX0iQI/AAAAAAAAAgU/dvVKTTNLB-Q/w36-h26-no/top.png)](https://github.com/nilsschmidt1337/ldparteditor/wiki#table-of-contents)
+[![Top](https://lh5.googleusercontent.com/-UNx5HtHVvYo/VTPVcBX0iQI/AAAAAAAAAgU/dvVKTTNLB-Q/w36-h26-no/top.png)](https://github.com/nilsschmidt1337/ldparteditor/wiki/home-backup#table-of-contents)
