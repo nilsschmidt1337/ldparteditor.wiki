@@ -1,4 +1,4 @@
-# LDPartEditor User Manual (Work In Progress)
+# LDPartEditor User Manual (Work In Progress / Legacy)
 
 ***
 This manual does not cover all [official LDraw specifications](http://www.ldraw.org/documentation/ldraw-org-file-format-standards.html) which were ratified by the LDraw Standards Commitee. If you want to start from the beginning, you should probably read the specifications first and gather some experience from [the community forums](http://forums.ldraw.org) to get started.
@@ -7,8 +7,6 @@ Becoming famliar with "part authoring", the creation of parts, is just like play
 
 If you want to drop me a note, please create an **issue** [here](https://github.com/nilsschmidt1337/ldparteditor/issues) or [chat with me](http://bloochat.com/ldpartedit).
 
-
-## Version 0.8.15
 
 # Table of Contents
 0. [Getting Started](https://github.com/nilsschmidt1337/ldparteditor/wiki/home-backup#1-getting-started)
@@ -253,6 +251,30 @@ CSG supports the following shapes
 - [x] CSG_CYLINDER
 - [x] CSG_ELLIPSOID
 - [x] CSG_QUAD
+
+You can use the CSG_QUALITY value to set the side or edge count of CSG_CIRCLE, CSG_CONE, CSG_CYLINDER and CSG_ELLIPSOID.
+
+```AutoIt
+
+0 BFC CERTIFY CCW
+
+0 ;) // Ellipsoid with quality 4
+0 !LPE CSG_QUALITY 4
+0 !LPE CSG_ELLIPSOID e 7 0 0 0 1.35 0 0 0 1.35 0 0 0 1.35
+
+0 ;) // Cylinder with quality 5
+0 !LPE CSG_QUALITY 5
+0 !LPE CSG_CYLINDER c  15 2 -1 0 .7 0 0 0 2 0 0 0 .7
+
+0 !LPE CSG_COMPILE e
+0 !LPE CSG_COMPILE c
+
+```
+
+This code will generate this:
+
+![csg_quality](https://lh3.googleusercontent.com/sWeYwQ4ktdt772_4t_JxBssDsRCKY65IPWsuKw0c_MmBREt5Pa20QCF8S_sFIWuQYZF6ZPp03iG9MlX2SA-MWj4maBgGPWzg2pU3mkEm-uJ0rBkZ5DWIgKYg0VDOWcmd1KdehNe_6McrKPViCG-MqE6dy4NCDJ0Z5-FYGJbrHAq5Gy2nMxq-w3TdKSw-oBpGJTXJirb0KvuNqsatZDbyXmMuDt_WWtdn-QuU2CmWi077YFjvNskoRLa45ypNR19-hZSsFDCjB6SUOrL8Zyf7ciSvAJUzYTbHLxU8AiETTLQFVtedzdFL42buL1b9ZYVx3KggHEcbYwGuQoeeVOMq57q3ZHfMlCAQHbQ7lkquTloDxjb9L3QgQ_0qdQDPuKM-kDR5JHebN7160SKUcThCIjd8H7jygfLGiiVYfAc8uXrGPjJR_2OuU3NMnYDfxncq_UcHDiFx9VBD4xSpPbbXSMleoJ6w0MIBqGs3LDh_p8LY4IQqlG2XsXhoccL4y2_or3FjtgtenABhO0HmijUft-YhEYPPwkkZsAuriWCLfdeKxAxYvBr0wTCQWwaTszNCpalUMo1w-bRMQni6CdM1K0OE90AevJre7CbqeLCs960yZhbmWJN1=w241-h325-no)
+
 
 [![Top](https://lh5.googleusercontent.com/-UNx5HtHVvYo/VTPVcBX0iQI/AAAAAAAAAgU/dvVKTTNLB-Q/w36-h26-no/top.png)](https://github.com/nilsschmidt1337/ldparteditor/wiki/home-backup#table-of-contents)
 
