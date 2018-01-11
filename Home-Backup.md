@@ -135,7 +135,7 @@ Button  | Action
 
 ## Text Editor Features for the Advanced User
 
-###!LPE INLINE
+### !LPE INLINE
 
 A click on ![Compile Subfile Data](https://lh5.googleusercontent.com/-0-BOpkbUNm8/VTO-TYPSx4I/AAAAAAAAAfo/d8R6Z1F-q7M/w26-h23-no/txtCompileSubfiles.PNG) **Update/Compile linked Subfile Data** reloads the sub-file content and parses the file for the special **!LPE INLINE** meta command.
 All data between **!LPE INLINE** and **!LPE INLINE END** is parsed as subfile data.
