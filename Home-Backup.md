@@ -17,6 +17,7 @@ If you want to drop me a note, please create an **issue** [here](https://github.
     * [Text Editor Buttons](https://github.com/nilsschmidt1337/ldparteditor/wiki/home-backup#text-editor-buttons)
 3. [Text Editor Features for the Advanced User](https://github.com/nilsschmidt1337/ldparteditor/wiki/home-backup#text-editor-features-for-the-advanced-user)
     * [!LPE INLINE](https://github.com/nilsschmidt1337/ldparteditor/wiki/home-backup#lpe-inline)
+    * [CSG - Constructive Solid Geometry](https://github.com/nilsschmidt1337/ldparteditor/wiki/home-backup#lpe-csg---contructive-solid-geometry-csg)
 4. [The 3D Editor](https://github.com/nilsschmidt1337/ldparteditor/wiki/home-backup#4-the-3d-editor)
     * [Primitive Area](https://github.com/nilsschmidt1337/ldparteditor/wiki/home-backup#primitive-area)
     * [Subfile Manipulation Tricks](https://github.com/nilsschmidt1337/ldparteditor/wiki/home-backup#subfile-manipulation-tricks)
