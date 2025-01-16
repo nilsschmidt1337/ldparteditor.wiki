@@ -251,6 +251,7 @@ CSG supports the following shapes
 - [x] CSG_CUBOID
 - [x] CSG_CYLINDER
 - [x] CSG_ELLIPSOID
+- [x] CSG_ELLIPSOID2
 - [x] CSG_QUAD
 
 You can use the CSG_QUALITY value to set the side or edge count of CSG_CIRCLE, CSG_CONE, CSG_CYLINDER and CSG_ELLIPSOID.
